@@ -204,3 +204,7 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - **First mission card**: until you've played anything on a side, the campaign opens with "New to Arkside? Start here", which takes you to that side's first skirmish (Dry Docks for the Resistance).
 - **First mission tips**: on that mission, a tip card walks you through selecting, moving and cover, acting, ending your turn, then on turn 2 what makes each build different (try the crawl gap or a barricade) and the goal. Skip any time; it only runs once.
 - **Briefings lead with the job**: the objective and turn budget first ("Blow the wall gate · 11 turns"), then what finishing it gets you (the next stage, extra turns, a new drop point; or for defence, where you fall back to). The story, rivals, routes and stage list sit under "Full transmission".
+
+# Update 24: rooftop flicker fixed
+
+- Walkable rooftops (container homes, the cantina, office, towers, Founders' apartments and walls, control rooms) no longer flicker in a dark checkerboard as the camera moves or zooms. The roof's floor tiles and the building's own roof cap were drawn at exactly the same height; the building now sits a hair lower so the tiles always show.
