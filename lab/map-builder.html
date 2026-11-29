@@ -2117,6 +2117,11 @@ function bldBuildAll(){if(!scene)return;const T=bldTex(),lit=!!TM.lamps,lo=!HI()
       const r=Math.min(W2,D2)*.48,tk=new THREE.Mesh(new THREE.CylinderGeometry(r,r,1.2,20),new THREE.MeshLambertMaterial({map:T.water}));tk.position.set(B.cx,lh+.6,B.cz);g.add(tk);const cap=new THREE.Mesh(new THREE.ConeGeometry(r*1.04,.35,20),mt('#8a8f94'));cap.position.set(B.cx,lh+1.37,B.cz);g.add(cap);cyl(g,.05,.05,lh,mt('#5f6b70'),B.cx,lh/2,B.cz,8)}
     else if(b.t==='bridge'){const ax=b.w>=b.d,pl=sm('#8b6a48','planks'),rope=mt('#3a2c22');box(g,ax?W2:.8,.06,ax?.8:D2,pl,B.cx,top-.03,B.cz);
       for(const s2 of[-.42,.42]){box(g,ax?W2:.025,.025,ax?.025:D2,rope,B.cx+(ax?0:s2),top+.42,B.cz+(ax?s2:0));for(let k=0;k<=(ax?W2:D2);k+=.5)box(g,.03,.42,.03,rope,ax?B.x0+k:B.cx+s2,top+.21,ax?B.cz+s2:B.z0+k)}}
+    // Walkable roofs: the floor tiles drawn on the roof sit at exactly the
+    // roof's height, and so does the building's own roof cap, so the two
+    // flickered in a checkerboard as the camera moved. Sinking the building
+    // a hair keeps the tiles cleanly on top.
+    if(['home','cantina','office','tower','apt','wallw','ctrl'].includes(b.t))g.position.y=-.015;
     stat.add(g)}
   // merge the static parts into one mesh per material (roofs stay live so they can fade)
   // cables with bulbs strung between neighbouring rooftops
