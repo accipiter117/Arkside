@@ -432,3 +432,18 @@ body[data-faction="security"] .tape{display:none}
 .firstmis b{display:block;font:600 22px/1.1 Teko,sans-serif;text-transform:uppercase;margin:2px 0 4px}.firstmis span{display:block;font-size:14px;line-height:1.35;opacity:.85}.firstmis .kick{color:var(--acc)}
 .no3d{border:2px solid #c8321f;border-radius:10px;padding:10px 12px;margin:10px 0;background:rgba(200,50,31,.08)}.no3d p{margin:4px 0 0;font-size:14px;line-height:1.35}
 .fail .btn{margin-top:12px}
+/* Enemy turn: the squad rail and action row fade and ignore taps. The objective pill and menu stay. */
+#roster,#detail,#undoBtn{transition:opacity .3s}
+body.enemyturn #roster,body.enemyturn #detail,body.enemyturn #undoBtn{opacity:.15;pointer-events:none}
+body.enemyturn #roster *{pointer-events:none}
+/* Since your last turn */
+#since{position:absolute;left:64px;right:58px;top:58px;z-index:4;display:block;text-align:left;border:0;background:var(--glass2);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;border-radius:12px;padding:9px 12px;box-shadow:0 4px 14px rgba(0,0,0,.35);font:inherit;max-width:420px}
+#since b{display:block;font:600 17px/1 Teko,sans-serif;letter-spacing:.4px;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
+#since ul{margin:0;padding:0 0 0 16px;font-size:14px;line-height:1.35}#since small{display:block;font-size:12px;opacity:.75;margin-top:3px}#since .x{opacity:.55}
+/* Keyboard hints, only once a key has been pressed */
+.kb{display:none}
+body.kbd .kb{display:inline-block;min-width:16px;padding:0 4px;margin-left:4px;border:1px solid currentColor;border-radius:4px;font:700 11px/15px 'Barlow Condensed',sans-serif;opacity:.7;text-align:center}
+body.kbd .act .kb{position:absolute;top:2px;right:2px;margin:0}
+.endturn{position:relative}
+body.kbd .ch .kb{position:absolute;left:-6px;top:-6px;margin:0;background:var(--glass2);color:#fff;opacity:1;z-index:2}
+body.kbd .endturn .kb{top:-9px;right:6px;background:var(--glass2);color:#fff;opacity:1}

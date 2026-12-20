@@ -27,9 +27,9 @@ const rivalLvl=r=>lvlOf(r.xp);
 // The four who deploy next: highest level, then experience, among the fit.
 function rivalsDeploy(f){const R=rivalsFor(f);return R.members.filter(r=>!r.injured).sort((a,b)=>rivalLvl(b)-rivalLvl(a)||b.xp-a.xp).slice(0,4)}
 const RIVAL_BASE={soldier:'trooper',medic:'medic',engineer:'engineer',operative:'infiltrator'};
-function rivalStats(r){const T=ETYPES[RIVAL_BASE[r.cls]],D=DF(),lvl=rivalLvl(r),B=EB[r.body],w=WPN[r.weapon],sc=10;
-  return{hp:Math.round((B.hp*.85+sc+8*(lvl-1)+(r.trait==='tough'?15:0))*D.hp),move:B.move+(lvl>=3?1:0)+(r.trait==='quick'?1:0),vis:B.vis,
-    weapon:{...w,acc:w.acc+T.acc+D.acc+3*(lvl-1)+(r.trait==='steady'?8:0),dmg:Math.round(w.dmg*T.dmg*D.dmg)},lvl}}
+function rivalStats(r){const T=ETYPES[RIVAL_BASE[r.cls]],D=DF(),lvl=rivalLvl(r),B=EB[r.body],w=WPN[r.weapon],RT=TUNING.rivals,sc=RT.hpBase;
+  return{hp:Math.round((B.hp*RT.hpScale+sc+RT.hpPerLevel*(lvl-1)+(r.trait==='tough'?RT.tough:0))*D.hp),move:B.move+(lvl>=RT.moveAtLevel?1:0)+(r.trait==='quick'?1:0),vis:B.vis,
+    weapon:{...w,acc:w.acc+T.acc+D.acc+RT.accPerLevel*(lvl-1)+(r.trait==='steady'?RT.steady:0),dmg:Math.round(w.dmg*T.dmg*D.dmg)},lvl}}
 // Turn a freshly spawned grunt into this rival.
 function makeRival(e,r){const st=rivalStats(r);Object.assign(e,{rival:r,name:r.name,short:r.name,cls:r.cls,body:r.body,look:r.look,wkey:r.weapon,weapon:st.weapon,hp:st.hp,maxHp:st.hp,move:st.move,vis:st.vis,lvl:st.lvl,trait:r.trait,nemesis:r.nemesis||null,kills:0});
   rebuildModel(e);if(e.el){e.el.classList.add('rival');updBar(e)}S.rivalUnits.push(e);return e}

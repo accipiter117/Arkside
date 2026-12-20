@@ -208,3 +208,12 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 # Update 24: rooftop flicker fixed
 
 - Walkable rooftops (container homes, the cantina, office, towers, Founders' apartments and walls, control rooms) no longer flicker in a dark checkerboard as the camera moves or zooms. The roof's floor tiles and the building's own roof cap were drawn at exactly the same height; the building now sits a hair lower so the tiles always show.
+
+# Update 25: lessons from the other games, part 1 (quick wins)
+
+- **Enemy speed: Watch, Fast or Instant** (Settings and the in-game menu). Instant resolves enemy, ally and civilian turns at once: units snap to their end tiles and shots show only as hit and miss popups. Your own operatives always animate at Watch speed. Old saves keep their choice (`settings.fast:true` becomes Fast); the new value is `settings.speed`.
+- **The HUD steps back on the enemy turn.** The squad rail and action row fade to 15% and ignore taps until your turn starts. The objective pill and menu stay.
+- **The camera frames enemy actions** (Watch and Fast): it holds still when the action is already on screen, and pulls back to where you left it when your turn starts. Move the camera yourself during the enemy turn and it stops framing and stays where you put it.
+- **"Since your last turn"** card at the start of each turn: who was hit and for how much, who went down, enemy objective progress, rivals spotted, traps the enemy sprang and reinforcements. Five lines at most, then "+ n more". Tap to dismiss; Settings and the in-game menu turn it off (`settings.since`).
+- **Keyboard shortcuts** for laptops: 1 to 4 operatives, Q W E R the action buttons, F aims at the best shot and fires on a second press, Esc backs out, Space or Enter ends the turn (same confirmation), Z undoes, arrows or Shift+WASD pan, + and - zoom, [ and ] rotate. Key labels appear on the buttons only after a key is pressed and disappear at the next touch.
+- **One tuning table.** Every balance number now lives in `src/tuning.js` (`TUNING`), read everywhere from there: bodies, weapons, enemy types, difficulty, levels, the hit chance formula, ability numbers, enemy AI thresholds, traps, civilians, rival bonuses and per-operation turn overrides. `docs/TUNING.md` lists the numbers worth trying first. No balance changes: unit stats and hit chances match the previous build exactly.

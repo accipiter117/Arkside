@@ -57,7 +57,7 @@ try {
       if (i === 0) await page.evaluate(ids => { window.__dep1 = ids }, sp.rivals);
       // Play: squad shoots rivals first, allies are counted when they shoot or move.
       const res = await page.evaluate(async i => {
-        SPD = .2; let allyActs = 0;
+        SPD = .2; SAVE.settings.speed = 'fast'; let allyActs = 0;
         const orig = allyAct; allyAct = async a => { const x = a.x, z = a.z, hp = living('e').reduce((s, e) => s + e.hp, 0); await orig(a); if (a.x !== x || a.z !== z || living('e').reduce((s, e) => s + e.hp, 0) !== hp) allyActs++ };
         let downed = null, intelHit = false, revealedBefore = living('e').filter(e => e.rival && e.rival.revealed).length;
         for (let t = 0; t < 4 && !S.over; t++) {

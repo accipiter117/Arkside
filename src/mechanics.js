@@ -85,7 +85,7 @@ function moveLinks(u,x,z){const out=[],a=G[z][x];if(!freeRunner(u))return out;
 function mechSmash(u,t,show){if(!smashable(t))return;const kind=t.obj==='sheet'?'sheet wall':'barricade';
   if(t.objMesh){tileGroup.remove(t.objMesh);t.objMesh=null}t.obj=null;t.fort=false;t.built=null;
   if(show){const p=W(t.x,t.z);p.y=topY(t)+.4;burst(p,14,t.sheetCol||0x8a7a66,2.4,.7,-7,1.3,.8);sfx('debris',p);sfx('boom',p);shake(.18);
-    if(u.rig)u.rig.once('Punch',1.4/SPD);log(`${u.team==='p'?u.name:'An enemy heavy'} charges through the ${kind}.`)}
+    if(u.rig)u.rig.once('Punch',1.4/RS());log(`${u.team==='p'?u.name:'An enemy heavy'} charges through the ${kind}.`)}
   else log(`You hear something heavy smash through a ${kind}.`)}
 
 
@@ -227,12 +227,12 @@ async function mechDo(u,act){clearUndo();S.busy=true;
     S.credit[u.op.id]=(S.credit[u.op.id]||0)+1;S.busy=false;afterOrder();return}
   if(act.k==='trap'){const t=S.traps[act.i];await face(u,t.x,t.z);u.acted=true;await trapFire(t,u);S.busy=false;afterOrder()}}
 
-async function trapFire(t,by){if(!trapLive(t))return;t.used=true;if(t.tgt)t.tgt.visible=false;const who=by?(by.team==='p'?by.name:'The enemy'):'Something';
+async function trapFire(t,by){if(!trapLive(t))return;t.used=true;if(t.tgt)t.tgt.visible=false;const who=by?(by.team==='p'?by.name:'The enemy'):'Something';if(by&&by.team==='e')sinceNote('trap:'+t.x+','+t.z,`The enemy set off the ${TRAP_INFO[t.type][0].toLowerCase()}`);
   const hitArea=(area,n,knock)=>{for(const[x,z]of area){for(const v of units){if(v.gone||v.down||v.x!==x||v.z!==z)continue;damage(v,n,by);if(knock&&!v.down&&v.cls!=='turret'){v.stun=Math.max(v.stun||0,1);popup(v,'Knocked down','hurt')}}}};
   if(t.type==='crane'){banner('Cargo drop!',by&&by.team==='e'?'enemy':'');log(`${who} shoots the hook. The cargo drops!`);const c=t.cargo,y0=c.position.y,yb=.35;await tween(420,k=>{c.position.y=y0-(y0-yb)*k*k});if(t.cable)t.cable.visible=false;shake(.35);
-    const ctr=t.area.reduce((a,[x,z])=>[a[0]+x/4,a[1]+z/4],[0,0]);puff(W(ctr[0],ctr[1]),10,0x9a8f80,1.4);hitArea(t.area,45,true);const[cx,cz]=t.crate||t.area[0];const ct=G[cz][cx];
+    const ctr=t.area.reduce((a,[x,z])=>[a[0]+x/4,a[1]+z/4],[0,0]);puff(W(ctr[0],ctr[1]),10,0x9a8f80,1.4);hitArea(t.area,TUNING.traps.craneDamage,true);const[cx,cz]=t.crate||t.area[0];const ct=G[cz][cx];
     for(const[x,z]of t.area)G[z][x].trapZone=null;if(!units.some(v=>!v.gone&&v.x===cx&&v.z===cz&&!v.down)){ct.obj='crate';ct.cargoCrate=true}sfx('boom',W(ctr[0],ctr[1]))}
-  else if(t.type==='barrels'){log(`${who} sets off the barrels!`);await explode(G[t.z][t.x],false);if(t.mesh)t.mesh.visible=false;G[t.z][t.x].obj=null;S.dmgKind='blast';hitArea(trapArea(t),40,false);S.dmgKind=null;
+  else if(t.type==='barrels'){log(`${who} sets off the barrels!`);await explode(G[t.z][t.x],false);if(t.mesh)t.mesh.visible=false;G[t.z][t.x].obj=null;S.dmgKind='blast';hitArea(trapArea(t),TUNING.traps.barrelDamage,false);S.dmgKind=null;
     for(const o of S.traps)if(o!==t&&o.type==='barrels'&&trapLive(o)&&Math.max(Math.abs(o.x-t.x),Math.abs(o.z-t.z))<=1){await sleep(150);await trapFire(o,by)}}
   else if(t.type==='steam'||t.type==='fuel'){const area=trapArea(t),kind=t.type;log(kind==='steam'?`${who} bursts the steam valve!`:`${who} lights the fuel spill!`);sfx(kind==='steam'?'hit':'boom',W(t.x,t.z));
     const meshes=area.map(([x,z])=>{const m=new THREE.Mesh(new THREE.BoxGeometry(.95,kind==='steam'?1.6:.25,.95),new THREE.MeshBasicMaterial({color:kind==='steam'?0xeef4f6:0xff7a2a,transparent:true,opacity:kind==='steam'?.55:.5,depthWrite:false}));const p=W(x,z);m.position.set(p.x,topY(G[z][x])+(kind==='steam'?.8:.12),p.z);scene.add(m);if(kind==='steam')G[z][x].smoke=true;return m});
@@ -278,7 +278,7 @@ function mechSpotCheck(){if(!S.points||M.defend)return;for(const p of S.points){
 async function mechEnemyTraps(){if(!S.traps)return;for(const t of S.traps){if(!trapLive(t))continue;const area=trapArea(t);
   const mine=squad().filter(v=>!v.down&&area.some(([x,z])=>x===v.x&&z===v.z)).length,theirs=living('e').filter(v=>area.some(([x,z])=>x===v.x&&z===v.z)).length;if(!mine||theirs)continue;
   if(TRAP_SHOOT.has(t.type)){const sh=living('e').filter(e=>e.cls!=='turret'&&!e.acted&&e.seen!==undefined).map(e=>({e,c:trapShot(e,t)})).filter(o=>o.c>0).sort((a,b)=>b.c-a.c)[0];
-    if(sh&&Math.random()<.65){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=Math.random()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
+    if(sh&&Math.random()<TUNING.traps.enemyShootChance){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=Math.random()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
   else{const e=living('e').find(e=>e.cls!=='turret'&&!e.acted&&adj(e,t));if(e){e.acted=true;await trapFire(t,e)}}}}
 // Player shot at a trap.
 async function fireAtTrap(u,t){const c=trapShot(u,t);if(!c)return;clearUndo();S.busy=true;refresh();await face(u,t.x,t.z);const hit=Math.random()*100<c;
@@ -299,7 +299,7 @@ function mechShowArea(t){if(!hl)return;for(const[x,z]of trapArea(t)){const tl=ti
    walk through them but can't stop on them. Cap: about 6 to 10 in
    shanty areas, 2 to 4 in Security areas, in between on the industrial
    decks, halved on Low graphics. A mission can set civ:n. */
-function civCount(){const th=THEME_OF[M.id]||'container',R=S.R||Math.random;let n=M.civ!=null?M.civ:th==='container'?6+Math.floor(R()*5):th==='founders'?2+Math.floor(R()*3):4+Math.floor(R()*3);return HI()?n:Math.ceil(n/2)}
+function civCount(){const th=THEME_OF[M.id]||'container',R=S.R||Math.random;const CV=TUNING.civilians,rr=a=>a[0]+Math.floor(R()*(a[1]-a[0]+1));let n=M.civ!=null?M.civ:rr(th==='container'?CV.container:th==='founders'?CV.founders:CV.other);return HI()?n:Math.ceil(n/2)}
 function civFaction(){return (THEME_OF[M.id]||'container')==='founders'?'security':'resistance'}
 function civLook(i,R){const sec=civFaction()==='security';const look=LOOK({faction:civFaction(),sex:R()<.5?'female':'male',body:R()<.2?'light':'medium',cls:'soldier',weapon:'rifle',skin:Math.floor(R()*6),hairCol:Math.floor(R()*7),face:['long','square','angular','broad'][Math.floor(R()*4)],facial:['none','stubble','beard','none'][Math.floor(R()*4)],hair:['buzz','crop','shaved','slick','dreads','topknot'][Math.floor(R()*6)],
     headgear:sec?['none','cap','headset'][Math.floor(R()*3)]:['none','beanie','bandana','none'][Math.floor(R()*4)],facegear:sec?'none':['none','mask','none'][Math.floor(R()*3)],armour:'none',top:['tee','long','hoodie','jacket'][Math.floor(R()*4)],primary:sec?[2,5,1][Math.floor(R()*3)]:[1,3,5][Math.floor(R()*3)],secondary:sec?[5,1][Math.floor(R()*2)]:[3,5,1][Math.floor(R()*3)],gloves:'none'});
