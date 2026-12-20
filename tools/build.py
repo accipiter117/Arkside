@@ -34,6 +34,7 @@ JS_PARTS = {
     "//__MECH__": "mechanics.js",
     "//__RIVALS__": "rivals.js",
     "//__CONTROL__": "control.js",
+    "//__BOT__": "bot.js",
     "//__TERRAIN_KIT__": "terrain-kit.js",
     "//__RETARGET__": "retarget.js",
     "//__UNITS_BASE__": "units-base.js",

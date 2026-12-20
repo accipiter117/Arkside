@@ -38,7 +38,7 @@ async function run([faction, mi]) {
       await page.goto(url + PAGE);
       await page.waitForFunction(()=>window.ARKSIDE, null, {timeout:20000});
       const title = await page.evaluate(async ([faction, mi, low, turns, anim])=>{
-        SAVE.settings.fast = true; SPD = .2; SAVE.settings.speed = 'fast'; SAVE.settings.sound = false; SAVE.settings.gfx = low ? 'low' : 'high'; SAVE.settings.units = 'animated';
+        SAVE.settings.fast = true; window.TEST_SPD = .2; SPD = .2; SAVE.settings.sound = false; SAVE.settings.gfx = low ? 'low' : 'high'; SAVE.settings.units = 'animated';
         if (!(await RIG.wait(8000))) throw new Error('soldier models failed to load');
         setFaction(faction); CUR.mi = mi; viewBrief();
         document.querySelector('#deploy').click();

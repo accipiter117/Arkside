@@ -227,7 +227,7 @@ async function mechDo(u,act){clearUndo();S.busy=true;
     S.credit[u.op.id]=(S.credit[u.op.id]||0)+1;S.busy=false;afterOrder();return}
   if(act.k==='trap'){const t=S.traps[act.i];await face(u,t.x,t.z);u.acted=true;await trapFire(t,u);S.busy=false;afterOrder()}}
 
-async function trapFire(t,by){if(!trapLive(t))return;t.used=true;if(t.tgt)t.tgt.visible=false;const who=by?(by.team==='p'?by.name:'The enemy'):'Something';if(by&&by.team==='e')sinceNote('trap:'+t.x+','+t.z,`The enemy set off the ${TRAP_INFO[t.type][0].toLowerCase()}`);
+async function trapFire(t,by){if(!trapLive(t))return;t.used=true;if(by)tally(by,'traps',t.type);if(t.tgt)t.tgt.visible=false;const who=by?(by.team==='p'?by.name:'The enemy'):'Something';if(by&&by.team==='e')sinceNote('trap:'+t.x+','+t.z,`The enemy set off the ${TRAP_INFO[t.type][0].toLowerCase()}`);
   const hitArea=(area,n,knock)=>{for(const[x,z]of area){for(const v of units){if(v.gone||v.down||v.x!==x||v.z!==z)continue;damage(v,n,by);if(knock&&!v.down&&v.cls!=='turret'){v.stun=Math.max(v.stun||0,1);popup(v,'Knocked down','hurt')}}}};
   if(t.type==='crane'){banner('Cargo drop!',by&&by.team==='e'?'enemy':'');log(`${who} shoots the hook. The cargo drops!`);const c=t.cargo,y0=c.position.y,yb=.35;await tween(420,k=>{c.position.y=y0-(y0-yb)*k*k});if(t.cable)t.cable.visible=false;shake(.35);
     const ctr=t.area.reduce((a,[x,z])=>[a[0]+x/4,a[1]+z/4],[0,0]);puff(W(ctr[0],ctr[1]),10,0x9a8f80,1.4);hitArea(t.area,TUNING.traps.craneDamage,true);const[cx,cz]=t.crate||t.area[0];const ct=G[cz][cx];
@@ -278,10 +278,10 @@ function mechSpotCheck(){if(!S.points||M.defend)return;for(const p of S.points){
 async function mechEnemyTraps(){if(!S.traps)return;for(const t of S.traps){if(!trapLive(t))continue;const area=trapArea(t);
   const mine=squad().filter(v=>!v.down&&area.some(([x,z])=>x===v.x&&z===v.z)).length,theirs=living('e').filter(v=>area.some(([x,z])=>x===v.x&&z===v.z)).length;if(!mine||theirs)continue;
   if(TRAP_SHOOT.has(t.type)){const sh=living('e').filter(e=>e.cls!=='turret'&&!e.acted&&e.seen!==undefined).map(e=>({e,c:trapShot(e,t)})).filter(o=>o.c>0).sort((a,b)=>b.c-a.c)[0];
-    if(sh&&Math.random()<TUNING.traps.enemyShootChance){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=Math.random()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
+    if(sh&&rnd()<TUNING.traps.enemyShootChance){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=rnd()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
   else{const e=living('e').find(e=>e.cls!=='turret'&&!e.acted&&adj(e,t));if(e){e.acted=true;await trapFire(t,e)}}}}
 // Player shot at a trap.
-async function fireAtTrap(u,t){const c=trapShot(u,t);if(!c)return;clearUndo();S.busy=true;refresh();await face(u,t.x,t.z);const hit=Math.random()*100<c;
+async function fireAtTrap(u,t){const c=trapShot(u,t);if(!c)return;clearUndo();S.busy=true;refresh();await face(u,t.x,t.z);const hit=rnd()*100<c;
   sfx(u.wkey==='shotgun'?'shotgun':'shot',u.group.position);u.acted=true;u.disg=0;alarm(`${u.name} opened fire`);if(hit)await trapFire(t,u);else{log(`${u.name} missed the ${TRAP_INFO[t.type][0].toLowerCase()}.`)}S.busy=false;afterOrder()}
 // Red danger area for a trap, shown while aiming or on long-press.
 function mechShowArea(t){if(!hl)return;for(const[x,z]of trapArea(t)){const tl=tileAt(x,z);if(tl&&tl.type!=='water')hlTile(tl,0xff3b2a,.4)}}
@@ -338,7 +338,7 @@ async function civTurn(){const cap=civCount();if(!cap||!S.civAxis)return;const A
   applyFog()}
 // A missed shot may hit a civilian standing on the line of fire.
 function civStray(a,b){const cs=units.filter(u=>u.cls==='civ'&&!u.down&&!u.gone);if(!cs.length)return;const dx=b.x-a.x,dz=b.z-a.z,steps=Math.ceil(Math.hypot(dx,dz)*3);
-  for(let i=1;i<steps;i++){const t=i/steps,x=Math.round(a.x+dx*t),z=Math.round(a.z+dz*t);const c=cs.find(u=>u.x===x&&u.z===z);if(c&&Math.random()<.5){damage(c,Math.round(a.weapon.dmg*.8),a);log('A stray shot hits a civilian.');return}}}
+  for(let i=1;i<steps;i++){const t=i/steps,x=Math.round(a.x+dx*t),z=Math.round(a.z+dz*t);const c=cs.find(u=>u.x===x&&u.z===z);if(c&&rnd()<.5){damage(c,Math.round(a.weapon.dmg*.8),a);log('A stray shot hits a civilian.');return}}}
 
 /* ---------- the prisoner (Breakout) ----------
    Mara Quill, a Resistance organiser held in the island prison. She joins

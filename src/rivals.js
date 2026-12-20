@@ -17,12 +17,12 @@ const RIVAL_SQUADS={security:['Blue Wolves','Iron Tide','Harbour Watch','Sixth C
 const RIVAL_SLOTS=[['soldier','heavy'],['engineer','heavy'],['operative','light'],['medic','light'],['soldier','medium'],['engineer','medium']];
 
 function rivalsFor(f){SAVE.rivals=SAVE.rivals||{resistance:null,security:null};if(!SAVE.rivals[f]){SAVE.rivals[f]=genRivals(f);persist()}return SAVE.rivals[f]}
-function genRivals(f){const ef=ENEMY_OF[f],names=[...RIVAL_NAMES[ef]].sort(()=>Math.random()-.5),traits=Object.keys(RIVAL_TRAITS).sort(()=>Math.random()-.5),R=Math.random;
-  const members=RIVAL_SLOTS.map(([cls,body],i)=>{const wpns=BODY_WPN[body].filter(w=>cls==='operative'?['smg','mpistol','dmr'].includes(w):cls==='medic'?['smg','rifle','dmr'].includes(w):true);const weapon=pick(wpns);
-    const look=LOOK({name:names[i],callsign:'',faction:ef,sex:R()<.45?'female':'male',body,cls,weapon,skin:Math.floor(R()*6),hairCol:Math.floor(R()*7),face:pick(['long','square','angular','broad']),expr:pick(['grim','neutral','snarl','smirk']),facial:pick(['none','stubble','beard','goatee','none']),mark:pick(['none','none','scar','paint']),
-      hair:pick(['buzz','crop','shaved','slick','mohawk','topknot']),headgear:ef==='security'?pick(['helmet','cap','none','headset']):pick(['bandana','beanie','none','goggles']),facegear:pick(['none','none','shades','mask']),top:pick(['tee','long','jacket','hoodie']),armour:ef==='security'?(body==='heavy'?'riot':pick(['carrier','rig'])):(body==='heavy'?'scrap':pick(['rig','carrier'])),legs:pick(['cargo','armoured','jeans']),gloves:pick(['none','fingerless','tactical']),primary:Math.floor(R()*6),secondary:Math.floor(R()*6)});
-    return{id:'rv'+i+'_'+Math.random().toString(36).slice(2,6),name:names[i],cls,body,weapon,look,xp:0,lvl:1,trait:traits[i],revealed:false,injured:false,nemesis:null}});
-  return{name:pick(RIVAL_SQUADS[ef]),members}}
+function genRivals(f){const ef=ENEMY_OF[f],R=S&&S.R?S.R:Math.random,pk=a=>a[Math.floor(R()*a.length)],names=[...RIVAL_NAMES[ef]].sort(()=>R()-.5),traits=Object.keys(RIVAL_TRAITS).sort(()=>R()-.5);
+  const members=RIVAL_SLOTS.map(([cls,body],i)=>{const wpns=BODY_WPN[body].filter(w=>cls==='operative'?['smg','mpistol','dmr'].includes(w):cls==='medic'?['smg','rifle','dmr'].includes(w):true);const weapon=pk(wpns);
+    const look=LOOK({name:names[i],callsign:'',faction:ef,sex:R()<.45?'female':'male',body,cls,weapon,skin:Math.floor(R()*6),hairCol:Math.floor(R()*7),face:pk(['long','square','angular','broad']),expr:pk(['grim','neutral','snarl','smirk']),facial:pk(['none','stubble','beard','goatee','none']),mark:pk(['none','none','scar','paint']),
+      hair:pk(['buzz','crop','shaved','slick','mohawk','topknot']),headgear:ef==='security'?pk(['helmet','cap','none','headset']):pk(['bandana','beanie','none','goggles']),facegear:pk(['none','none','shades','mask']),top:pk(['tee','long','jacket','hoodie']),armour:ef==='security'?(body==='heavy'?'riot':pk(['carrier','rig'])):(body==='heavy'?'scrap':pk(['rig','carrier'])),legs:pk(['cargo','armoured','jeans']),gloves:pk(['none','fingerless','tactical']),primary:Math.floor(R()*6),secondary:Math.floor(R()*6)});
+    return{id:'rv'+i+'_'+R().toString(36).slice(2,6),name:names[i],cls,body,weapon,look,xp:0,lvl:1,trait:traits[i],revealed:false,injured:false,nemesis:null}});
+  return{name:pk(RIVAL_SQUADS[ef]),members}}
 const rivalLvl=r=>lvlOf(r.xp);
 // The four who deploy next: highest level, then experience, among the fit.
 function rivalsDeploy(f){const R=rivalsFor(f);return R.members.filter(r=>!r.injured).sort((a,b)=>rivalLvl(b)-rivalLvl(a)||b.xp-a.xp).slice(0,4)}

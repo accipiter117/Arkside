@@ -50,7 +50,7 @@ try {
       await page.waitForTimeout(600);
       if (faction === 'resistance') await page.screenshot({path: path.join(ROOT, 'shots', `ops-${id}${STAGE ? '-s' + STAGE : ''}.png`)});
       const res = await page.evaluate(async turns => {
-        SPD = .2; SAVE.settings.speed = 'fast';
+        window.TEST_SPD = .2; SPD = .2;
         for (let t = 0; t < turns && !ARKSIDE.S.over; t++) {
           for (const u of squad().filter(p => !p.down)) {
             if (ARKSIDE.S.over) break;

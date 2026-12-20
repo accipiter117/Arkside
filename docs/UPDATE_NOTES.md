@@ -217,3 +217,12 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - **"Since your last turn"** card at the start of each turn: who was hit and for how much, who went down, enemy objective progress, rivals spotted, traps the enemy sprang and reinforcements. Five lines at most, then "+ n more". Tap to dismiss; Settings and the in-game menu turn it off (`settings.since`).
 - **Keyboard shortcuts** for laptops: 1 to 4 operatives, Q W E R the action buttons, F aims at the best shot and fires on a second press, Esc backs out, Space or Enter ends the turn (same confirmation), Z undoes, arrows or Shift+WASD pan, + and - zoom, [ and ] rotate. Key labels appear on the buttons only after a key is pressed and disappear at the next touch.
 - **One tuning table.** Every balance number now lives in `src/tuning.js` (`TUNING`), read everywhere from there: bodies, weapons, enemy types, difficulty, levels, the hit chance formula, ability numbers, enemy AI thresholds, traps, civilians, rival bonuses and per-operation turn overrides. `docs/TUNING.md` lists the numbers worth trying first. No balance changes: unit stats and hit chances match the previous build exactly.
+
+# Update 26: lessons from the other games, part 2 (replays and spectating)
+
+- **Seeded missions.** Every mission and operation runs from a seed, so the same seed and the same orders always play out the same way. Add `?seed=anything` to the address to fix the next mission's seed (handy for reproducing a bug).
+- **Command log.** Every order you give (move, shoot, ability, objective, trap, end turn and so on) is recorded, with the random number state. Undo takes the last order back off the log, so a replay never sees undone moves.
+- **Watch the replay** on the debrief screen: the last finished mission on each side, replayed with no fog at 1×, 2× or 4×, with a scrubber to jump to any turn. It runs in a sandbox, so nothing it does touches your campaign.
+- **Watch a battle** from the title menu: pick a side and any mission or operation, and bots play both sides with no fog. Also sandboxed.
+- **`tools/replay-test.mjs`** plays four missions with the bot (including an undo), replays each from its log and checks the end state matches exactly.
+- Enemy looks now vary with the seed, so two runs of the same mission can field slightly different looking squads (same stats).
