@@ -226,3 +226,9 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - **Watch a battle** from the title menu: pick a side and any mission or operation, and bots play both sides with no fog. Also sandboxed.
 - **`tools/replay-test.mjs`** plays four missions with the bot (including an undo), replays each from its log and checks the end state matches exactly.
 - Enemy looks now vary with the seed, so two runs of the same mission can field slightly different looking squads (same stats).
+
+# Update 27: lessons from the other games, part 3 (balance runner)
+
+- **`tools/balance.mjs`** plays every operation with bots on both sides, seeded, and reports attack win rate, turns used against the turns available, which stage stops the attackers, downs, and how often routes, abilities and traps get used. Results go to `docs/balance/`; `docs/BALANCE.md` explains how to read them and summarises the first full run.
+- **Fixed: Service Lift’s escort robot never appeared** when escorting it was the first stage, so that stage couldn’t be won. It now spawns at the start.
+- The player bot got smarter for this: it routes the way its body can actually go, smashes walls in the way with grenades when that’s the only route, goes and works an objective in reach before taking a shot, and walks the escort robot.

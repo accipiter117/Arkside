@@ -3645,10 +3645,10 @@ function startMission(m,ops,opts={}){
   ops.forEach((op,i)=>{const sp=info.spawns[i],l=lvlOf(op.xp),B=EB[op.body],w=WPN[op.weapon];
     const P=new Set(op.perks||[]),st=opStats(op),wp={...w,acc:st.acc};if(P.has('marksman')&&op.weapon==='sniper')wp.range+=2;
     const u=newUnit({op,team:'p',name:op.name,short:op.name,cls:op.cls,body:op.body,lvl:l,hp:st.hp+DF().php,maxHp:st.hp+DF().php,move:st.move,vis:B.vis+(P.has('eagle')?1:0),weapon:wp,x:sp.x,z:sp.z,look:op.look,wkey:op.weapon,perks:P});units.push(u);makeUnitMesh(u)});
-  for(const[t,x,z]of m.enemies)spawnEnemy(t,x,z,S.R);spawnCivilians(info);if(m.defend)topUpAttackers(99);rivalsStart(m,info);ctlStart(m);
+  for(const[t,x,z]of m.enemies)spawnEnemy(t,x,z,S.R);spawnCivilians(info);if(m.defend)topUpAttackers(99);rivalsStart(m,info);ctlStart(m);spawnEscortBot(curObj());
   const sp=info.spawns[0],p=W(sp.x,sp.z);camState.target.set(p.x*.5,0,p.z*.5);camState.zoom=1;camState.angle=Math.PI/4;fit();
   $('#mtitle').textContent=m.title;$('#sheet').hidden=true;$('#menuSheet').hidden=true;$('#miniWrap').hidden=true;$('#toasts').innerHTML='';S.sel=squad()[0];computeVis();refresh();banner('Your turn');
-  if(S.coach<0&&!S.auto){if(!S.alerted)setTimeout(()=>log('You haven’t been spotted. Shots on unaware enemies get +20 accuracy.'),1500);setTimeout(()=>log('Tip: press and hold anything for details. Swipe the bottom panel to switch operative.'),5200)}}
+  if(S.coach<0&&!S.auto){const s0=S;if(!S.alerted)setTimeout(()=>S===s0&&log('You haven’t been spotted. Shots on unaware enemies get +20 accuracy.'),1500);setTimeout(()=>S===s0&&log('Tip: press and hold anything for details. Swipe the bottom panel to switch operative.'),5200)}}
 
 /* ---------- fog ---------- */
 function computeVis(){const vis=new Set();mechBeamVis(vis);
@@ -4379,7 +4379,7 @@ async function balanceGame(o){const f=o.faction,t0=performance.now();let error=n
   try{await botBattle({faction:f,mi:-1,op:o.op,seed:o.seed,diff:o.diff||'normal',rate:0,rivals:null,ops,maxTurns:o.maxTurns||40})}catch(e){error=String(e&&e.stack||e).slice(0,300)}
   const m=M,st=m.stages||[],won=S.result?S.result.won:null,defend=!!m.defend,atkWon=won==null?null:defend?!won:won;
   const out={op:o.op,title:m.title,faction:f,seed:o.seed,diff:o.diff||'normal',defend,won,atkWon,over:!!S.over,why:S.result?S.result.why:'',
-    turns:S.turn,budget:TUNING.turns[m.id]||m.turns||null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
+    turns:S.turn,budget:TUNING.turns[m.id]||m.turns||null,budgetMax:(TUNING.turns[m.id]||m.turns||0)+(m.stages||[]).reduce((a,st)=>a+(st.addTurns||0),0)||null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
     downs:{...S.downs},tally:JSON.parse(JSON.stringify(S.tally)),error,ms:Math.round(performance.now()-t0)};
   sandboxOut();return out}
 

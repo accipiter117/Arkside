@@ -1,0 +1,7859 @@
+{
+ "label": "first-run",
+ "diff": "normal",
+ "xp": 300,
+ "games": 10,
+ "rows": [
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "side": "resistance",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 21.6,
+   "budget": 11,
+   "budgetMax": 30,
+   "failStage": {
+    "2": 2,
+    "3": 8
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 80
+   },
+   "downsPlayer": 12.2,
+   "downsEnemy": 16.2,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "side": "security",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 23.2,
+   "budget": 11,
+   "budgetMax": 30,
+   "failStage": {
+    "2": 3,
+    "3": 7
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 70
+   },
+   "downsPlayer": 15.4,
+   "downsEnemy": 14.7,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "side": "resistance",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 20,
+   "turns": 22.5,
+   "budget": 11,
+   "budgetMax": 25,
+   "failStage": {
+    "2": 2,
+    "3": 6
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 60
+   },
+   "downsPlayer": 10.2,
+   "downsEnemy": 12.8,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "side": "security",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 10,
+   "turns": 22.7,
+   "budget": 11,
+   "budgetMax": 25,
+   "failStage": {
+    "2": 3,
+    "3": 6
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 60
+   },
+   "downsPlayer": 10.3,
+   "downsEnemy": 11.8,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "side": "resistance",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 7.2,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "2": 1,
+    "3": 9
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 90
+   },
+   "downsPlayer": 7.8,
+   "downsEnemy": 2.7,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "side": "security",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 50,
+   "turns": 18.1,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "1": 1,
+    "2": 2,
+    "3": 2
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 20
+   },
+   "downsPlayer": 10.7,
+   "downsEnemy": 6.8,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "side": "security",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 22.9,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "3": 10
+   },
+   "worstStage": {
+    "stage": 3,
+    "share": 100
+   },
+   "downsPlayer": 25.6,
+   "downsEnemy": 5.9,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "side": "resistance",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 10,
+   "turns": 14.1,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "1": 7,
+    "2": 2
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 70
+   },
+   "downsPlayer": 4.6,
+   "downsEnemy": 5.6,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "side": "resistance",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 14.3,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "1": 6,
+    "2": 4
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 60
+   },
+   "downsPlayer": 7.9,
+   "downsEnemy": 5.8,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "side": "security",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 15.9,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "1": 5,
+    "2": 5
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 50
+   },
+   "downsPlayer": 9.3,
+   "downsEnemy": 5.9,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "side": "resistance",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "1": 10
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 100
+   },
+   "downsPlayer": 1.3,
+   "downsEnemy": 2.1,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "side": "security",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "1": 10
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 100
+   },
+   "downsPlayer": 1.1,
+   "downsEnemy": 2.6,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "side": "resistance",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 20,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "2": 6,
+    "3": 4
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 60
+   },
+   "downsPlayer": 13.7,
+   "downsEnemy": 14.5,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "side": "security",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 19.3,
+   "budget": 11,
+   "budgetMax": 29,
+   "failStage": {
+    "1": 1,
+    "2": 5,
+    "3": 4
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 50
+   },
+   "downsPlayer": 13.7,
+   "downsEnemy": 12.8,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "side": "resistance",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "2": 10
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 100
+   },
+   "downsPlayer": 5.8,
+   "downsEnemy": 12.6,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "side": "security",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 17.4,
+   "budget": 11,
+   "budgetMax": 23,
+   "failStage": {
+    "1": 4,
+    "2": 3,
+    "3": 3
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 40
+   },
+   "downsPlayer": 7.5,
+   "downsEnemy": 11.6,
+   "errors": 0,
+   "stuck": 0
+  }
+ ],
+ "usage": {
+  "p": {
+   "routes": {
+    "winch": 37,
+    "ladder": 94,
+    "tunnel": 108,
+    "vent": 161,
+    "zipline": 50,
+    "gap": 6,
+    "vault": 120
+   },
+   "abil": {
+    "grenade": 404,
+    "patch": 965
+   },
+   "traps": {
+    "barrels": 12
+   }
+  },
+  "e": {
+   "routes": {
+    "vent": 161,
+    "ladder": 185,
+    "winch": 174,
+    "zipline": 62,
+    "tunnel": 74,
+    "gap": 48,
+    "vault": 34
+   },
+   "abil": {},
+   "traps": {
+    "barrels": 39,
+    "steam": 13,
+    "fuel": 1
+   }
+  }
+ },
+ "results": [
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "Escort the bot",
+   "downs": {
+    "p": 15,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 2,
+      "patch": 13
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 2,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 2035,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 20,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 11,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 13,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 3,
+      "ladder": 1
+     },
+     "abil": {
+      "patch": 12,
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 4,
+      "ladder": 5,
+      "winch": 3,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 2084,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 20,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 11,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 10,
+    "e": 19
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 5,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 2243,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 17,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 14,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 8,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 4,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 6,
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 2280,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 22,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 9,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 13,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 5,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1045,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "Escort the bot",
+   "downs": {
+    "p": 9,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 2,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 2,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2
+     }
+    }
+   },
+   "error": null,
+   "ms": 990,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 17,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 14,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 10,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 4,
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 940,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 25,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 6,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 12,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 3,
+      "winch": 2,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1552,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 29,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 2,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 17,
+    "e": 20
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1,
+      "ladder": 2,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 7,
+      "patch": 12
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 11,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2
+     }
+    }
+   },
+   "error": null,
+   "ms": 1579,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 7,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 15,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "winch": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 8,
+      "winch": 2,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1903,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 12,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 6,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1694,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 1,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 9,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 5,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {
+      "patch": 11,
+      "grenade": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "winch": 4
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1184,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 13,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 14
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1430,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 13,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1263,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 13,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 13
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "winch": 4
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1182,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 4,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 4
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 11
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1718,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 15,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 5
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 927,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 13,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 6,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 9,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 1
+     },
+     "abil": {
+      "patch": 5,
+      "grenade": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2
+     }
+    }
+   },
+   "error": null,
+   "ms": 825,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 6,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 24,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 9,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3,
+      "winch": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 655,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 8,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 12
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1338,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 7,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 23,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 7,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 525,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 7,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 23,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 6,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 629,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 6,
+    "e": 23
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 5
+     },
+     "abil": {
+      "grenade": 7,
+      "patch": 10
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "winch": 3,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1483,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 7,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 23,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 5,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 1,
+      "vent": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 735,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 5,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 16,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The prison yard",
+   "downs": {
+    "p": 8,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 431,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 8,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 22,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 7,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1,
+      "vent": 1
+     },
+     "abil": {
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 709,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 8,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 22,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 7,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3,
+      "winch": 2,
+      "tunnel": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 633,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 10,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 20,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 13,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 4,
+      "zipline": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 882,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 6,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 24,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 7,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 556,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2",
+   "title": "Breakout",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Mara Quill was left behind. Without her, the breakout is over.",
+   "turns": 8,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 22,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The getaway",
+   "downs": {
+    "p": 9,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3,
+      "vent": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 657,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 5,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 541,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 7,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 524,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The vault",
+   "downs": {
+    "p": 6,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 2,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 936,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The vault",
+   "downs": {
+    "p": 5,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 4,
+      "grenade": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1030,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 6,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 663,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 3,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 545,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 3,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 552,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 3,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 604,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The concourse",
+   "downs": {
+    "p": 1,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 466,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 749,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 3,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 710,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 13,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 8,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 12,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 4,
+      "ladder": 1,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 756,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3d",
+   "title": "Terminal: Blackout",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 3,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 7,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2,
+      "zipline": 1
+     },
+     "abil": {
+      "patch": 8,
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 4,
+      "vent": 1,
+      "zipline": 2,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1235,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 3,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 533,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 4,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 514,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 17,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 7,
+      "gap": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 12
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 5,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 743,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 4,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 552,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 16,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 5,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 13,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 956,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 20,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 11,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 8,
+      "zipline": 1,
+      "vent": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 691,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 628,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 522,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 600,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 873,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 0,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 832,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 515,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 518,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 402,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "gap": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 560,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 541,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 454,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 13,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 8,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 15,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 693,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 16,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "tunnel": 6,
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 11
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 853,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 20,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 10,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 13,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 4,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "winch": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1038,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 23,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 7,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 16,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 5,
+      "vent": 4,
+      "tunnel": 7
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "winch": 1,
+      "vent": 3,
+      "tunnel": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1355,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 22,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 8,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 12,
+    "e": 22
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 6,
+      "tunnel": 5,
+      "vent": 3,
+      "winch": 2
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 3,
+      "winch": 3,
+      "zipline": 1,
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1019,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 16,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 5,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 3,
+      "winch": 2,
+      "zipline": 1,
+      "vent": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 815,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 17,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 13,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 18,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 5,
+      "winch": 1,
+      "vent": 1,
+      "tunnel": 3,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 759,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 9,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 5,
+      "tunnel": 3,
+      "vent": 4,
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 1,
+      "ladder": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 810,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 10,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 14
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "tunnel": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 740,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 10,
+    "e": 18
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 7,
+      "zipline": 1,
+      "vent": 3,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 11
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 1,
+      "winch": 2,
+      "zipline": 1,
+      "vault": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 821,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 12,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 5,
+      "vent": 5,
+      "tunnel": 4
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "winch": 1,
+      "ladder": 3,
+      "vent": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 900,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 4,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 3,
+      "vent": 2,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 869,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1,
+      "vault": 1,
+      "tunnel": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 625,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 3,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 1,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 2,
+      "tunnel": 3,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 860,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 6,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 5,
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 4,
+      "zipline": 1,
+      "vent": 1,
+      "tunnel": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1029,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "winch": 1,
+      "tunnel": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 969,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 1,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "winch": 2,
+      "zipline": 1,
+      "vent": 2,
+      "tunnel": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 963,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 4,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "tunnel": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 966,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 11,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 1,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "tunnel": 2,
+      "vault": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 782,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "tunnel": 2,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1146,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "Escort the bot",
+   "downs": {
+    "p": 17,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 16
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 3,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2
+     }
+    }
+   },
+   "error": null,
+   "ms": 903,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 23,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 8,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 17,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "winch": 2
+     },
+     "abil": {
+      "patch": 6,
+      "grenade": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 4,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1282,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 22,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 9,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 13,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "winch": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 12
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 4,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1161,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 31,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 20,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 6,
+      "winch": 2,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 11
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 4,
+      "ladder": 6,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1674,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 2,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "Escort the bot",
+   "downs": {
+    "p": 18,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2
+     },
+     "abil": {
+      "patch": 9,
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1203,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 20,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 11,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 10,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 4,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 4,
+      "ladder": 3,
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1247,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 10,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 17,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 4,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1044,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 23,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 8,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 11,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 3,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 4,
+      "ladder": 6,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1406,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 14,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 5,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 9,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 5
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 781,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 31,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "Take the docks",
+   "downs": {
+    "p": 20,
+    "e": 21
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "patch": 18,
+      "grenade": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 5,
+      "winch": 2,
+      "zipline": 2
+     },
+     "abil": {},
+     "traps": {
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1311,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1",
+   "title": "Container City Push",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 30,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "Escort the bot",
+   "downs": {
+    "p": 11,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "ladder": 2,
+      "winch": 2
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 2,
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 895,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 10,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 868,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 9,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 995,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 8,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 11
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 4,
+      "ladder": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1100,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 7,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 6
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1141,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 9,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4,
+      "tunnel": 1,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 3
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 772,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 15,
+    "e": 19
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 3,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 13
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 3,
+      "ladder": 3,
+      "winch": 4,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1175,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 15,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 14
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1030,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The street",
+   "downs": {
+    "p": 12,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 5,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 907,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The sea wall",
+   "downs": {
+    "p": 2,
+    "e": 0
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 353,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 16,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 8,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 8,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 1,
+      "winch": 1,
+      "zipline": 1,
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 792,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 5,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 15,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 4
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 15
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 1,
+      "tunnel": 1,
+      "winch": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1029,
+   "consoleErrors": []
+  },
+  {
+   "op": "x1d",
+   "title": "Container City Hold",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 25,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The crane",
+   "downs": {
+    "p": 9,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 6,
+      "vent": 3,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 9,
+      "patch": 15
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 3,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1253,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 3,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 14,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 15
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 3,
+      "winch": 2,
+      "zipline": 2,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 879,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 15,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 9,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 14,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 13
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 841,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The prison yard",
+   "downs": {
+    "p": 11,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 675,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 15,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 2
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 15
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 8,
+      "zipline": 4,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1043,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": false,
+   "atkWon": true,
+   "over": true,
+   "why": "They completed their objective.",
+   "turns": 14,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 10,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 8,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 3,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 622,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The boats",
+   "downs": {
+    "p": 11,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 12
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 2,
+      "winch": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 939,
+   "consoleErrors": []
+  },
+  {
+   "op": "x2d",
+   "title": "Breakout: Lockdown",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The prison yard",
+   "downs": {
+    "p": 9,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "ladder": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 873,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 9,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 23,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 2,
+      "vent": 3
+     },
+     "abil": {
+      "patch": 2,
+      "grenade": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1062,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 12,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 23,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 6
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 837,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 25,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 5,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 30,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 5,
+      "ladder": 2,
+      "vent": 5
+     },
+     "abil": {},
+     "traps": {
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1360,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 30,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 33,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 12,
+      "vent": 1,
+      "ladder": 2,
+      "zipline": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1486,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 11,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 19,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 12,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 598,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 23,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 7,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 28,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1,
+      "vent": 1
+     },
+     "abil": {
+      "patch": 4,
+      "grenade": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 6
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 867,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 12,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 18,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "tunnel": 1,
+      "vent": 3
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 5,
+      "vent": 4
+     },
+     "abil": {},
+     "traps": {
+      "steam": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 896,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 26,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 4,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 32,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 6,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1075,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 638,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 30,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 29,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 11,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 10,
+      "ladder": 2,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1312,
+   "consoleErrors": []
+  },
+  {
+   "op": "x3",
+   "title": "Terminal: Data Run",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 27,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 3,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The platform",
+   "downs": {
+    "p": 28,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 9,
+      "vent": 4,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {
+      "fuel": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1446,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 12,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 5
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 6,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1042,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 4,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 494,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 17,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 4,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 18,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 6
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 6,
+      "tunnel": 1,
+      "vent": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 615,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 4,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 522,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 8,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "gap": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 485,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "grenade": 1,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 396,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 19,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 2,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 16,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 4,
+      "tunnel": 1,
+      "zipline": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 576,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 17,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 6,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 12
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 4,
+      "vent": 1,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 860,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 421,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 468,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 486,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 10,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 4
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 7,
+      "vent": 1,
+      "winch": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 818,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 360,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 333,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 362,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 0,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "gap": 1
+     },
+     "abil": {
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 424,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 342,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 400,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 2,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 407,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The foundry floor",
+   "downs": {
+    "p": 4,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 4,
+      "zipline": 2,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 376,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 14,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 5,
+      "tunnel": 4
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 1,
+      "winch": 1,
+      "zipline": 1,
+      "vent": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 749,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 14,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 5,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "ladder": 2,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 701,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 21,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 9,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 3,
+      "tunnel": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 2,
+      "tunnel": 4,
+      "winch": 2,
+      "zipline": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 986,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 25,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 5,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 23,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 3,
+      "tunnel": 5,
+      "ladder": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 2,
+      "vent": 2,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1003,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 13,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 17,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 10,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 1,
+      "vent": 1,
+      "tunnel": 4
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "vent": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 564,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 17,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 4,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 14,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 4,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 3,
+      "tunnel": 1,
+      "vent": 2,
+      "ladder": 2,
+      "vault": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 728,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 30,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 23,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 3,
+      "ladder": 1,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 15
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 1,
+      "tunnel": 2,
+      "ladder": 2,
+      "zipline": 2,
+      "vent": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1115,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 15,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 6,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 12,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "tunnel": 5,
+      "vent": 3
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "vent": 1,
+      "vault": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 813,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5",
+   "title": "Service Lift",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 29,
+   "turnsLeft": 12,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 14,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 3,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 7
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "tunnel": 1,
+      "ladder": 3
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 731,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 7,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 1,
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "vault": 2,
+      "tunnel": 2,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 567,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The foundry floor",
+   "downs": {
+    "p": 7,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 426,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 18
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 3,
+      "zipline": 2,
+      "ladder": 1,
+      "tunnel": 3,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 769,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The foundry floor",
+   "downs": {
+    "p": 13,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 385,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 18,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The gantries",
+   "downs": {
+    "p": 5,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vault": 2,
+      "zipline": 1,
+      "tunnel": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 663,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The foundry floor",
+   "downs": {
+    "p": 10,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 484,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 6,
+    "e": 13
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 3,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 2,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 961,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 6,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "winch": 1,
+      "zipline": 1,
+      "tunnel": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1065,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 24,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The atrium",
+   "downs": {
+    "p": 9,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 2,
+      "vent": 1
+     },
+     "abil": {
+      "grenade": 5,
+      "patch": 13
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "tunnel": 1,
+      "vent": 2,
+      "zipline": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 745,
+   "consoleErrors": []
+  },
+  {
+   "op": "x5d",
+   "title": "Service Lift: Lockdown",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 12,
+   "budget": 11,
+   "budgetMax": 23,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The foundry floor",
+   "downs": {
+    "p": 7,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vault": 4
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 568,
+   "consoleErrors": []
+  }
+ ]
+}

@@ -149,6 +149,6 @@ async function balanceGame(o){const f=o.faction,t0=performance.now();let error=n
   try{await botBattle({faction:f,mi:-1,op:o.op,seed:o.seed,diff:o.diff||'normal',rate:0,rivals:null,ops,maxTurns:o.maxTurns||40})}catch(e){error=String(e&&e.stack||e).slice(0,300)}
   const m=M,st=m.stages||[],won=S.result?S.result.won:null,defend=!!m.defend,atkWon=won==null?null:defend?!won:won;
   const out={op:o.op,title:m.title,faction:f,seed:o.seed,diff:o.diff||'normal',defend,won,atkWon,over:!!S.over,why:S.result?S.result.why:'',
-    turns:S.turn,budget:TUNING.turns[m.id]||m.turns||null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
+    turns:S.turn,budget:TUNING.turns[m.id]||m.turns||null,budgetMax:(TUNING.turns[m.id]||m.turns||0)+(m.stages||[]).reduce((a,st)=>a+(st.addTurns||0),0)||null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
     downs:{...S.downs},tally:JSON.parse(JSON.stringify(S.tally)),error,ms:Math.round(performance.now()-t0)};
   sandboxOut();return out}
