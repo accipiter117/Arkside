@@ -110,6 +110,9 @@ async function botMove(u,afterShot){const r=reach(u),G2=botGoalFor(u),g=G2.g,f=b
   const left=S.turnsLeft!=null?S.turnsLeft:99,need=d0/Math.max(1,u.move),push=left<need*2+2?14:7;
   for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);const t=G[z][x];if(t.trapZone)continue;u.x=x;u.z=z;
     const d=botDist(f,g,x,z);let sc=(d0-d)*(afterShot?2:push);if(g&&cheb({x,z},g)<=1)sc+=12;
+    // Extraction needs the carrier standing on an exit and someone standing on the item; others keep the exits clear.
+    const o2=curObj();if(o2&&o2.type==='extract'){if(u.carry&&t.exit)sc+=400;else if(t.exit)sc-=15;if(!S.carrier&&S.item&&x===S.item.x&&z===S.item.z)sc+=200}
+    if(o2&&o2.type==='rescue'){if(u===S.prisoner&&t.exit)sc+=400;else if(t.exit)sc-=15}
     let cov=seen.length?2:1,shot=0;for(const e of seen){cov=Math.min(cov,coverOf(t,G[e.z][e.x]));if(!u.acted)shot=Math.max(shot,hitChance(u,e))}
     sc+=cov*(seen.length?10:2)+t.h*2+shot*.15;if(seen.length&&cov===0)sc-=8;
     if(sc>bs){bs=sc;pick=[x,z]}}
@@ -146,9 +149,9 @@ async function watchBattle(back){let f='resistance';const pick=()=>{const L=batt
    frames. Returns what the balance report needs. */
 async function balanceGame(o){const f=o.faction,t0=performance.now();let error=null;
   const ops=JSON.parse(JSON.stringify(botSquad(f))).map(op=>({...op,xp:Math.max(op.xp,o.xp||0),injured:0}));
-  try{await botBattle({faction:f,mi:-1,op:o.op,seed:o.seed,diff:o.diff||'normal',rate:0,rivals:null,ops,maxTurns:o.maxTurns||40})}catch(e){error=String(e&&e.stack||e).slice(0,300)}
+  try{await botBattle({faction:f,mi:-1,op:o.op,seed:o.seed,diff:o.diff||'normal',rate:0,rivals:null,ops,maxTurns:o.maxTurns||80})}catch(e){error=String(e&&e.stack||e).slice(0,300)}
   const m=M,st=m.stages||[],won=S.result?S.result.won:null,defend=!!m.defend,atkWon=won==null?null:defend?!won:won;
   const out={op:o.op,title:m.title,faction:f,seed:o.seed,diff:o.diff||'normal',defend,won,atkWon,over:!!S.over,why:S.result?S.result.why:'',
-    turns:S.turn,budget:TUNING.turns[m.id]||m.turns||null,budgetMax:(TUNING.turns[m.id]||m.turns||0)+(m.stages||[]).reduce((a,st)=>a+(st.addTurns||0),0)||null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
+    turns:S.turn,budget:opTurns(m),budgetMax:opTurns(m)?opTurns(m)+(m.stages||[]).slice(1).reduce((a,st)=>a+stageTurnsOf(m,st),0):null,turnsLeft:S.turnsLeft,stage:S.stage||0,stages:st.length||1,stageName:st[S.stage||0]?st[S.stage||0].name:'',
     downs:{...S.downs},tally:JSON.parse(JSON.stringify(S.tally)),error,ms:Math.round(performance.now()-t0)};
   sandboxOut();return out}

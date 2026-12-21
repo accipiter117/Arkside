@@ -63,6 +63,7 @@ const TUNING={
   // Hit chance and damage.
   combat:{
     rangeFalloff:8,            // accuracy lost per tile past the weapon's best range
+    gruntDamage:1.3,           // your squad's damage against unnamed enemies (not rivals, turrets or the bot)
     cover:{half:20,full:40},   // accuracy lost against a target in cover
     hunker:20,                 // extra cover penalty while hunkered
     heightBonus:[8,15,22],     // shooting down 0.5, 1 and 2+ levels
@@ -104,5 +105,9 @@ const TUNING={
   // Turn budgets per operation. Each map sets its own (tools/maps/*.py, copied
   // into engine.js by sync.py). Put an id here to override it without
   // touching the map, for example x2:12.
-  turns:{}
+  turns:{},
+  // Extra turns for the attacking side in operations (you on attack, the
+  // enemy on defence, where it means a longer hold): at the start and on
+  // reaching each new stage.
+  attackTurns:{start:2,stage:2}
 };

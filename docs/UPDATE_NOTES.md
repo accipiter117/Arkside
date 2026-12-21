@@ -241,3 +241,11 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - **Hard:** enemies gang up on whoever is weakest, most exposed or already hit; flank on purpose; use every route their build allows; wait to spring a trap until two or more of yours are in it; go on overwatch whenever they don’t shoot; medics revive downed rivals first; and badly hurt rivals pull back into cover.
 - All of it lives in `TUNING.skill` in `src/tuning.js`. `docs/BALANCE.md` has the measured effect of each level.
 - Fixed: the balance bot could reuse a route map from the previous game, which made a few results differ between runs.
+
+# Update 29: attackers get more time, and the rank and file go down easier
+
+- **More turns for the attacking side in operations:** +2 at the start and +2 each time a new stage opens. Briefings and stage banners show the new totals. In defence operations the enemy is the attacker, so you hold a little longer.
+- **Your squad hits unnamed enemies 30% harder.** Named rivals, turrets and the escort robot are as tough as before.
+- Both numbers live in `src/tuning.js` (`attackTurns` and `combat.gruntDamage`).
+- Replays recorded before a balance change no longer offer “Watch the replay”, because they would play out differently on the new numbers.
+- The balance bot now steps onto exits and items when extracting, and gets Mara Quill onto the boats, rather than stopping next to them.

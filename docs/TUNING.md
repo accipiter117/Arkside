@@ -23,6 +23,8 @@ What is not in the table, on purpose:
 | Reinforcement cap | `difficulty.<level>.wave` | 1 to 3 | How many enemies arrive per reinforcement wave. |
 | Hard focus fire | `skill.hard.focus` | 10 to 35 | How strongly Hard enemies gang up on the weakest or most exposed operative. |
 | Easy spread | `skill.easy.spread`, `skill.easy.noise` | 6 to 20 | How much Easy enemies split their fire and pick odd targets. |
+| Attackers’ extra turns | `attackTurns.start`, `attackTurns.stage` | 0 to 6 | Extra time for whoever is attacking in an operation, at the start and as each stage opens. |
+| Damage to unnamed enemies | `combat.gruntDamage` | 1 to 2 | How quickly the rank and file go down to your squad. Rivals are unaffected. |
 | Turn budget | `turns.<op id>` | ±1 | The most direct way to make an operation easier or harder without changing any fight. |
 | Grenade damage | `abilities.grenade.dmg` | 25 to 40 | Whether grenades are a finisher or a cover-breaker. |
 | Medic heal | `abilities.patch.heal` | 30 to 50 | How long a squad can keep going in a long operation. |

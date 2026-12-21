@@ -49,3 +49,20 @@ Enemy stats are now identical at every difficulty; only behaviour, reinforcement
 - The order is right: Easy is clearly gentler (more stages cleared, fewer downs, the enemy almost never takes a defence), Hard is a little harder than Normal.
 - The 75 / 50 / 30% targets can’t be hit yet because attacking is broken at the base level: the bot never finishes an attack at any difficulty, and defending is won about 90% of the time. Tune Normal towards 50% first (see the first run above), then rerun these three and adjust `skill` to spread them out.
 - Hard’s clearest effect so far is on Terminal: Blackout, where the enemy attack goes from 10% to 30%.
+
+## Attack tuning, first pass (Matthew’s call: more turns for attackers, unnamed enemies die easier)
+
+- `TUNING.attackTurns` gives the attacking side +2 turns at the start of an operation and +2 each time a new stage opens (in defence operations that means holding a little longer). Briefings, stage banners and the runner all show the new totals.
+- `TUNING.combat.gruntDamage` makes your squad (and allies) do 1.3× damage to unnamed enemies. Rivals, turrets and the escort robot are unaffected. Unnamed troops do about 80% of the damage your squad takes, so this is the right target.
+- Bot fix found on the way: the bot treated “next to the goal” as arrived, so carriers parked beside the exit instead of stepping onto it, and nobody stood on the item to pick it up (Mara Quill had the same problem with the boats). Fixed. `docs/balance/baseline-fixed-bot.md` is the untuned game with the fixed bot.
+
+| | Untuned (fixed bot) | +2/+2 turns, 1.3× | +6/+8 turns, 2.5× (test only) |
+|---|---|---|---|
+| Your attacks won | 1% | 1% | 21% |
+| Stages cleared per attack | 1.39 | 1.48 | 1.95 |
+| Attack losses: whole squad down | 40 of 80 | 51 of 80 | 20 of 80 |
+| Attack losses: out of time | 33 of 80 | 23 of 80 | 36 of 80 |
+
+- The changes move things the right way (attackers get further and run out of time less), but even an extreme test setting only reaches 21%. Most bot losses are the whole squad going down, which points at the bot fighting worse than a person would. Calibrate against real play before pushing the numbers further.
+- The 2.5× column was measured before the carrier fix, so it slightly undersells that setting.
+- The Easy, Normal and Hard runs above (`p4-*`) were taken before this tuning; rerun them once the attack numbers are settled.
