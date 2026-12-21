@@ -63,6 +63,22 @@ Enemy stats are now identical at every difficulty; only behaviour, reinforcement
 | Attack losses: whole squad down | 40 of 80 | 51 of 80 | 20 of 80 |
 | Attack losses: out of time | 33 of 80 | 23 of 80 | 36 of 80 |
 
+- **Calibration from real play:** Matthew usually wins attack operations on Normal, but finds them a grind. So the bot is a clearly weaker player than a person, and its attack win rate is a floor. Read runs comparatively (did a change move stages cleared, downs and timeouts the right way?) rather than against the 40 to 60% band. The current values aim at the grind: more time, and the rank and file go down faster.
 - The changes move things the right way (attackers get further and run out of time less), but even an extreme test setting only reaches 21%. Most bot losses are the whole squad going down, which points at the bot fighting worse than a person would. Calibrate against real play before pushing the numbers further.
 - The 2.5× column was measured before the carrier fix, so it slightly undersells that setting.
-- The Easy, Normal and Hard runs above (`p4-*`) were taken before this tuning; rerun them once the attack numbers are settled.
+- The Easy, Normal and Hard runs above (`p4-*`) were taken before this tuning; the final runs below replace them.
+
+## Final runs at the shipped values (`docs/balance/final-easy.md`, `final-normal.md`, `final-hard.md`)
+
++2/+2 attack turns, 1.3× damage to unnamed enemies, identical enemy stats at every difficulty, 160 games each, 0 errors, 0 stuck.
+
+| | Easy | Normal | Hard |
+|---|---|---|---|
+| You win (all games) | 55% | 45% | 41% |
+| Your attacks won | 11% | 1% | 6% |
+| Stages cleared per attack | 1.86 | 1.48 | 1.46 |
+| Enemy attacks won (your defences broken) | 1% | 11% | 24% |
+
+- Difficulty now separates clearly, mostly through defence: Hard enemies break your line twice as often as Normal ones, Easy ones almost never.
+- On attack, Easy lets the bot get noticeably further. Normal and Hard attacks are about equally hard for the bot; Hard’s 6% against Normal’s 1% is a handful of games and within noise.
+- As above, the bot is a weaker player than a person, so read these as relative, not as the win rate you’ll see.
