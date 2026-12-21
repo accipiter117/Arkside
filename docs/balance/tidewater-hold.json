@@ -1,0 +1,988 @@
+{
+ "label": "tidewater-hold",
+ "diff": "normal",
+ "xp": 300,
+ "games": 10,
+ "rows": [
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "side": "resistance",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "failStage": {
+    "1": 1,
+    "2": 8,
+    "3": 1
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 80
+   },
+   "downsPlayer": 3.8,
+   "downsEnemy": 13.7,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "side": "security",
+   "defend": true,
+   "games": 10,
+   "played": 10,
+   "attackWin": 0,
+   "turns": 20.4,
+   "budget": 13,
+   "budgetMax": 29,
+   "failStage": {
+    "1": 4,
+    "2": 4,
+    "3": 2
+   },
+   "worstStage": {
+    "stage": 1,
+    "share": 40
+   },
+   "downsPlayer": 4.5,
+   "downsEnemy": 9.9,
+   "errors": 0,
+   "stuck": 0
+  }
+ ],
+ "usage": {
+  "p": {
+   "routes": {
+    "gap": 90,
+    "zipline": 2,
+    "winch": 5,
+    "vent": 3,
+    "tunnel": 1
+   },
+   "abil": {
+    "patch": 135,
+    "grenade": 37
+   },
+   "traps": {}
+  },
+  "e": {
+   "routes": {
+    "zipline": 169,
+    "gap": 40,
+    "winch": 1,
+    "tunnel": 1
+   },
+   "abil": {},
+   "traps": {}
+  }
+ },
+ "results": [
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 2442,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 4,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 9,
+      "zipline": 1
+     },
+     "abil": {
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 11,
+      "gap": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 2836,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 6,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 4,
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 12,
+      "winch": 1,
+      "gap": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 3186,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 2,
+    "e": 19
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 13
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 16,
+      "gap": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 3187,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 3,
+    "e": 15
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 8
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 11,
+      "gap": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1565,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 4,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "gap": 9
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3,
+      "zipline": 14
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1345,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 4,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 3
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 11,
+      "gap": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1325,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 3,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 7,
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 6
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 14,
+      "gap": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1139,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 2,
+    "e": 18
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 1,
+      "winch": 1,
+      "gap": 1
+     },
+     "abil": {
+      "patch": 8,
+      "grenade": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 9,
+      "gap": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1363,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 30,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 9,
+    "e": 12
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 6
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 14
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 7,
+      "gap": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 2075,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 650,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 527,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 4,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 3
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 8
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 13,
+      "gap": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 902,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {},
+     "abil": {
+      "patch": 4
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 583,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 0,
+   "stages": 3,
+   "stageName": "The rooftops",
+   "downs": {
+    "p": 1,
+    "e": 9
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "gap": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    },
+    "e": {
+     "routes": {},
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 690,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 4,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 7
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 5
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 14,
+      "gap": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1064,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 2,
+    "e": 17
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "vent": 1,
+      "gap": 9
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 7
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 15,
+      "gap": 5
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1111,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 30,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 11,
+    "e": 14
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 5,
+      "winch": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 11
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 8,
+      "gap": 5
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1273,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 30,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 14,
+    "e": 10
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 4,
+      "tunnel": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 14
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 7,
+      "gap": 5,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1045,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4d",
+   "title": "Tidewater Hold",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": true,
+   "won": true,
+   "atkWon": false,
+   "over": true,
+   "why": "",
+   "turns": 22,
+   "budget": 13,
+   "budgetMax": 29,
+   "turnsLeft": 0,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 6,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 4,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "zipline": 6,
+      "gap": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 748,
+   "consoleErrors": []
+  }
+ ]
+}

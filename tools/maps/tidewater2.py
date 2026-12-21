@@ -4,8 +4,9 @@ in the flooded shanty district. Attackers start on the south rooftops
 (z 28-31) and push north to the boats.
 
 Stage 1, the rooftops (z 22-31): container homes one and two storeys high,
-split by flooded alleys one tile wide (lights and mediums jump them),
-joined by rope bridges and plank boardwalks; the spotter relay on the tall
+split by flooded alleys one tile wide (too far below the roofs to jump),
+joined by rope bridges, plank boardwalks and ladders, so every start roof
+connects to the rest; the spotter relay on the tall
 mast roof (hack it).
 Stage 2, the drowned market (z 11-21): a grid of flood channels with plank
 bridges, the market hall on the dry square, the pump house (restart the
@@ -70,7 +71,8 @@ g.b('home', 20, 26, 3, 3, lv=6, face='w')
 g.b('stack', 0, 30, 2, 2, face='e', st=3); g.b('stack', 22, 30, 2, 2, face='w', st=3)
 g.b('home', 3, 29, 6, 3, lv=4, face='n'); g.b('home', 10, 29, 4, 3, lv=4, face='n'); g.b('home', 15, 29, 6, 3, lv=4, face='n')
 g.b('deck', 9, 27, 1, 1, face='s', hs=[4]); g.b('deck', 14, 27, 1, 1, face='s', hs=[4])     # boardwalks over the alleys
-g.b('bridge', 4, 25, 1, 1, lv=4, face='s'); g.b('bridge', 19, 25, 1, 1, lv=4, face='s')
+g.b('bridge', 3, 25, 1, 1, lv=4, face='s'); g.b('bridge', 21, 25, 1, 1, lv=4, face='s')   # rope bridges roof to roof
+g.b('deck', 6, 28, 1, 1, face='s', hs=[4]); g.b('deck', 12, 28, 1, 1, face='s', hs=[4])     # boardwalks off the west and middle start roofs
 g.b('deck', 12, 25, 1, 1, face='s', hs=[6])
 g.b('deck', 11, 19, 1, 3, face='e', hs=[2, 4, 6])                    # plank stairs down from the mast roof into the market
 g.b('deck', 0, 25, 1, 1, face='s', hs=[2]); g.b('deck', 23, 25, 1, 1, face='s', hs=[2])
