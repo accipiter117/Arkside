@@ -21,6 +21,8 @@ What is not in the table, on purpose:
 | Enemy "shoot now" threshold | `ai.shootAt` | 40 to 60 | Lower: enemies take more speculative shots and stay put. Higher: they reposition more before firing, which feels smarter but gives you more time. |
 | Enemy cover preference | `ai.coverWeight` | 12 to 24 | How hard enemies try to end their move in cover. |
 | Reinforcement cap | `difficulty.<level>.wave` | 1 to 3 | How many enemies arrive per reinforcement wave. |
+| Hard focus fire | `skill.hard.focus` | 10 to 35 | How strongly Hard enemies gang up on the weakest or most exposed operative. |
+| Easy spread | `skill.easy.spread`, `skill.easy.noise` | 6 to 20 | How much Easy enemies split their fire and pick odd targets. |
 | Turn budget | `turns.<op id>` | ±1 | The most direct way to make an operation easier or harder without changing any fight. |
 | Grenade damage | `abilities.grenade.dmg` | 25 to 40 | Whether grenades are a finisher or a cover-breaker. |
 | Medic heal | `abilities.patch.heal` | 30 to 50 | How long a squad can keep going in a long operation. |
@@ -34,7 +36,8 @@ What is not in the table, on purpose:
 | `body` | Health, move and vision for light, medium, heavy and turrets. |
 | `weapons` | Damage, range, best range (`opt`), accuracy and burst for every weapon. |
 | `enemies` | Per enemy type: health, weapon, accuracy modifier, damage multiplier, move override. |
-| `difficulty` | Easy, Normal and Hard: enemy accuracy, damage and health, reinforcement cap, extra operative health. |
+| `difficulty` | Easy, Normal and Hard: enemy accuracy, damage and health (kept the same at every level on purpose), reinforcement cap, extra operative health. |
+| `skill` | How well the enemy plays at each difficulty: focus fire, spreading fire, flanking, routes, traps, overwatch, revives and retreats. Normal is the original AI. |
 | `levels` | XP needed for each level. |
 | `combat` | The hit chance formula (falloff, cover, hunker, height, unaware, marked, clamps) and damage (flank, spread, bot). |
 | `abilities` | Damage, healing, shield, turret health and disguise turns. |

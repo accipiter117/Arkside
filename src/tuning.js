@@ -33,12 +33,29 @@ const TUNING={
     turret:{hp:70,w:'turret',acc:-4,dmg:.85},
     leader:{hp:160,w:'rifle',acc:-6,dmg:.8,move:4}},
 
-  // Difficulty. acc, dmg and hp apply to enemies; wave caps reinforcements per
-  // wave; php is extra health for your operatives.
+  // Difficulty. Enemy stats (acc, dmg, hp) are the same at every level:
+  // difficulty changes how well the enemy plays (see skill below), how big
+  // reinforcement waves are (wave) and, on Easy, adds health to your
+  // operatives (php).
   difficulty:{
-    easy:{label:'Easy',acc:-14,dmg:.7,hp:.8,wave:1,php:15},
+    easy:{label:'Easy',acc:-6,dmg:.85,hp:.92,wave:1,php:15},
     normal:{label:'Normal',acc:-6,dmg:.85,hp:.92,wave:2,php:0},
-    hard:{label:'Hard',acc:0,dmg:1,hp:1.05,wave:9,php:0}},
+    hard:{label:'Hard',acc:-6,dmg:.85,hp:.92,wave:9,php:0}},
+
+  // Enemy skill per difficulty. Normal is the original AI.
+  //  focus    bonus for shooting the weakest or most exposed operative (0 = off)
+  //  spread   penalty per shot already fired at a target this turn (spreads fire)
+  //  noise    random wobble added to target choice
+  //  flank    how much enemies value flanking spots (1 = infiltrators only, as before)
+  //  routes   use ziplines and drain tunnels
+  //  traps    0 never spring traps, 1 when one of yours is in the zone, 2 wait for two or more
+  //  ow       chance to go on overwatch after moving (ow:1 only from cover, as before; 'always' anywhere)
+  //  revive   medics revive downed rivals before healing anyone else
+  //  retreat  badly hurt rivals pull back into cover (fraction of max health)
+  skill:{
+    easy:{focus:0,spread:14,noise:12,flank:0,routes:false,traps:0,ow:.25,revive:false,retreat:0},
+    normal:{focus:0,spread:0,noise:0,flank:1,routes:true,traps:1,ow:1,revive:false,retreat:0},
+    hard:{focus:22,spread:0,noise:0,flank:1.6,routes:true,traps:2,ow:'always',revive:true,retreat:.35}},
 
   // XP needed for levels 2 to 5.
   levels:[0,100,250,450,700],

@@ -34,7 +34,7 @@ function botGoal(){const o=curObj();if(!o)return null;const T=(x,z)=>tileAt(x,z)
 // are worked from an adjacent tile. Cached per turn, objective and body.
 const botFieldCache=new Map();
 // relaxed: treat barricades and sheet walls as passable (cost 3), for working out which wall to clear.
-function botField(u,g,relaxed){if(!g)return null;const k=[S.turn,S.objIdx,S.stage,g.x,g.z,u.body,u.perks?[...u.perks].join():'',relaxed?1:0].join('|');let f=botFieldCache.get(k);if(f)return f;if(botFieldCache.size>60)botFieldCache.clear();
+function botField(u,g,relaxed){if(!g)return null;const k=[S.turn,S.objIdx,S.stage,g.x,g.z,u.body,u.perks?[...u.perks].join():'',relaxed?1:0].join('|');if(botFieldCache.owner!==S){botFieldCache.clear();botFieldCache.owner=S}let f=botFieldCache.get(k);if(f)return f;if(botFieldCache.size>60)botFieldCache.clear();
   const rev=new Map(),walk=t=>t&&t.type!=='water'&&t.type!=='gap'&&!t.flood,add=(a,b,c)=>{const kb=key(b.x,b.z);if(!rev.has(kb))rev.set(kb,[]);rev.get(kb).push([a,c])};
   for(const row of G)for(const a of row){if(!walk(a)||(a.obj&&!((u.body==='heavy'||relaxed)&&smashable(a))))continue;for(const[dx,dz]of D4){const b=tileAt(a.x+dx,a.z+dz);if(!b)continue;let c=moveCost(u,a,b);if(!c&&relaxed&&smashable(b)&&Math.abs(b.h-a.h)<=.5)c=3;if(c)add(a,b,c)}
     for(const[nx,nz,c]of moveLinks(u,a.x,a.z)){const b=tileAt(nx,nz);if(b)add(a,b,c)}}

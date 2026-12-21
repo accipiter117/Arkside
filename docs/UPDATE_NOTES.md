@@ -232,3 +232,12 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - **`tools/balance.mjs`** plays every operation with bots on both sides, seeded, and reports attack win rate, turns used against the turns available, which stage stops the attackers, downs, and how often routes, abilities and traps get used. Results go to `docs/balance/`; `docs/BALANCE.md` explains how to read them and summarises the first full run.
 - **Fixed: Service Lift’s escort robot never appeared** when escorting it was the first stage, so that stage couldn’t be won. It now spawns at the start.
 - The player bot got smarter for this: it routes the way its body can actually go, smashes walls in the way with grenades when that’s the only route, goes and works an objective in reach before taking a shot, and walks the escort robot.
+
+# Update 28: difficulty is now about how the enemy plays
+
+- **Enemy stats are the same at every difficulty.** Easy no longer weakens enemies and Hard no longer buffs them. Easy keeps +15 health for your operatives.
+- **Easy:** enemies still use cover, but spread their fire, don’t flank, don’t use ziplines, tunnels or traps, rarely go on overwatch, and send smaller reinforcement waves.
+- **Normal:** the enemy AI you know.
+- **Hard:** enemies gang up on whoever is weakest, most exposed or already hit; flank on purpose; use every route their build allows; wait to spring a trap until two or more of yours are in it; go on overwatch whenever they don’t shoot; medics revive downed rivals first; and badly hurt rivals pull back into cover.
+- All of it lives in `TUNING.skill` in `src/tuning.js`. `docs/BALANCE.md` has the measured effect of each level.
+- Fixed: the balance bot could reuse a route map from the previous game, which made a few results differ between runs.

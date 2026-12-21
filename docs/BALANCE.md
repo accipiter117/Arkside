@@ -31,3 +31,21 @@ It is a fair but plain player: it heads for the objective by the shortest route 
 ## Fixed while building the runner
 
 - **Service Lift’s escort robot never appeared** when the escort was the first stage (the robot only spawned when a later stage began), so stage 1 couldn’t be won. It now spawns at the start too. Bug fix only, no numbers changed.
+
+**Correction:** the first pass of this run had a bot bug: its route cache didn’t know which game it was in, so a game sometimes reused the previous game’s map (with walls already smashed). That made a few defence games differ between runs. Fixed; runs are now identical game for game. The rerun (`docs/balance/p4-normal.md`) gives the same picture and the same figures quoted above.
+
+## Difficulty as enemy skill (`docs/balance/p4-easy.md`, `p4-normal.md`, `p4-hard.md`)
+
+Enemy stats are now identical at every difficulty; only behaviour, reinforcement size and Easy’s +15 operative health differ. 160 games each, 0 errors, 0 stuck.
+
+| | Easy | Normal | Hard |
+|---|---|---|---|
+| Player wins (all games) | 49% | 44% | 44% |
+| Player wins attacking | 0% | 0% | 0% |
+| Stages cleared per attack | 1.64 | 1.38 | 1.24 |
+| Player wins defending | 99% | 89% | 88% |
+| Your downs per game | 7.8 | 9.8 | 9.9 |
+
+- The order is right: Easy is clearly gentler (more stages cleared, fewer downs, the enemy almost never takes a defence), Hard is a little harder than Normal.
+- The 75 / 50 / 30% targets can’t be hit yet because attacking is broken at the base level: the bot never finishes an attack at any difficulty, and defending is won about 90% of the time. Tune Normal towards 50% first (see the first run above), then rerun these three and adjust `skill` to spread them out.
+- Hard’s clearest effect so far is on Terminal: Blackout, where the enemy attack goes from 10% to 30%.

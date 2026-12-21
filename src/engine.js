@@ -771,6 +771,7 @@ let UNIT_SEQ=0;
 function newUnit(o){return Object.assign({nid:++UNIT_SEQ,perks:new Set(),moved:false,acted:false,down:false,ow:false,stun:0,disg:0,shield:0,carry:false,kills:0,cd:{},vis:6},o)}
 const DIFF=TUNING.difficulty;
 const DF=()=>DIFF[SAVE.settings.diff]||DIFF.normal;
+function SK(){return TUNING.skill[SAVE.settings.diff]||TUNING.skill.normal}
 function spawnEnemy(type,x,z,R){const T=ETYPES[type],ef=ENEMY_OF[CUR.faction],B=EB[T.body],sc=(CUR.mi<0?2:CUR.mi)*5,D=DF();
   const look=T.cls==='turret'?null:LOOK({faction:ef,sex:R()<.45?'female':'male',body:T.body,cls:T.cls,weapon:'rifle',skin:Math.floor(R()*6),hairCol:Math.floor(R()*7),face:['long','square','angular','broad'][Math.floor(R()*4)],facial:['none','stubble','beard','goatee'][Math.floor(R()*4)],hair:['buzz','crop','shaved','slick'][Math.floor(R()*4)],
     headgear:ef==='security'?(T.body==='heavy'?'riothelm':['helmet','cap','none'][Math.floor(R()*3)]):['bandana','beanie','none','none'][Math.floor(R()*4)],armour:ef==='security'?(T.body==='heavy'?'riot':'carrier'):(T.body==='heavy'?'scrap':'rig'),primary:type==='leader'?4:Math.floor(R()*3),secondary:1+Math.floor(R()*3),top:['tee','long','jacket','hoodie'][Math.floor(R()*4)]});
@@ -1147,7 +1148,7 @@ async function tracer(a,b,hit,col){if(!SPD)return;if(a.rig){a.rig.once('Idle_Sho
   const fl=new THREE.Mesh(new THREE.SphereGeometry(.09,8,6),new THREE.MeshBasicMaterial({color:0xfff0a0}));fl.position.copy(from);scene.add(fl);flashLight(from,0xffd27a,1.6,120);
   if(hit)burst(to,6,0xffd27a,2.4,.35,-5,.8,.8);else{const d=to.clone();d.y=Math.max(0,d.y-.5);burst(d,5,0xb8ab96,1.4,.45,-6,1,.6)}
   await tween(150,k=>{ln.material.opacity=1-k;fl.scale.setScalar(1+k)});scene.remove(ln);scene.remove(fl)}
-async function shoot(a,b,mod=0){if(a.team==='p'||a.seen||b.team==='p'){const pa=a.group.position,pb=b.group.position;camTo(new THREE.Vector3((pa.x+pb.x)/2,0,(pa.z+pb.z)/2),[pa,pb])}await face(a,b.x,b.z);const c=hitChance(a,b,mod),n=a.weapon.burst||1,fl=b.cls!=='turret'&&coverOf(G[b.z][b.x],G[a.z][a.x])===0;let dmg=0,hits=0;
+async function shoot(a,b,mod=0){if(a.team==='e'){if(b.aiT!==S.turn){b.aiT=S.turn;b.aiN=0}b.aiN++}if(a.team==='p'||a.seen||b.team==='p'){const pa=a.group.position,pb=b.group.position;camTo(new THREE.Vector3((pa.x+pb.x)/2,0,(pa.z+pb.z)/2),[pa,pb])}await face(a,b.x,b.z);const c=hitChance(a,b,mod),n=a.weapon.burst||1,fl=b.cls!=='turret'&&coverOf(G[b.z][b.x],G[a.z][a.x])===0;let dmg=0,hits=0;
   if(a.team==='e'&&!a.seen){a.group.visible=true;a.el.style.display=''}
   for(let i=0;i<n;i++){const hit=rnd()*100<c;if(hit){hits++;dmg+=a.weapon.dmg/n*(TUNING.combat.damageSpread[0]+rnd()*TUNING.combat.damageSpread[1])}await tracer(a,b,hit,a.team==='p'?0xffd27a:0x8fd8ff);await sleep(50)}
   if(a.team==='p'&&a.op){S.stats.shots++;if(hits)S.stats.hits++}if(a.team==='p')alarm(`${a.name} opened fire`);
@@ -1231,14 +1232,18 @@ function coverHere(x,z){const t=G[z][x];let c=0;for(const p of squad())if(!p.dow
 async function approach(e,t){const far=reach(e,60),best=[...far.d.keys()].map(k=>k.split(',').map(Number)).sort((a,b)=>Math.hypot(a[0]-t.x,a[1]-t.z)-Math.hypot(b[0]-t.x,b[1]-t.z))[0];if(best){await moveAlong(e,pathTo(far,best[0],best[1]).slice(0,e.move))}if(!e.down){const sh=bestShot(e);if(sh&&sh.c>=30)await shoot(e,sh.t)}}
 async function aiShootOrMove(e){const sh=bestShot(e);if(sh&&sh.c>=40){await shoot(e,sh.t);return}const sp=objSpots();if(sp.length)return approach(e,sp[0])}
 function knownTargets(e){return living('p').filter(p=>p.cls==='turret'||!(p.disg>0)||cheb(p,e)<=1)}
-function bestShot(e){let best=null;for(const t of knownTargets(e)){const c=hitChance(e,t);if(!c)continue;const s=c+(t.hp<40?15:0)+(t.carry?20:0)+(t.cls==='turret'?-10:0)+(t.cls==='bot'?(t.down?-60:-25):0)+(e.trait==='vengeful'&&t.op&&e.nemesis===t.op.id?25:0);if(!best||s>best.s)best={t,c,s}}return best}
-async function aiAct(e){
+function bestShot(e){let best=null;for(const t of knownTargets(e)){const c=hitChance(e,t);if(!c)continue;const s=c+(t.hp<40?15:0)+(t.carry?20:0)+(t.cls==='turret'?-10:0)+(t.cls==='bot'?(t.down?-60:-25):0)+(e.trait==='vengeful'&&t.op&&e.nemesis===t.op.id?25:0)+skillAim(e,t);if(!best||s>best.s)best={t,c,s}}return best}
+// Difficulty: Hard focuses the weakest, most exposed or already-hit operative; Easy spreads its fire and wobbles.
+function skillAim(e,t){const K=SK();let s=0;const hit=t.aiT===S.turn?t.aiN||0:0;if(K.focus&&t.team==='p'&&t.cls!=='turret'){s+=(1-t.hp/t.maxHp)*K.focus+(coverOf(G[t.z][t.x],G[e.z][e.x])===0?K.focus*.5:0)+(hit?K.focus*.5:0)}if(K.spread)s-=hit*K.spread;if(K.noise)s+=rnd()*K.noise;return s}
+async function aiAct(e){const K=SK();
   if((M.defend||M.control)&&e.role==='push'){if(e.seen)focus(e);await sleep(e.seen?260:60);if(e.stun>0)return;await pushAct(e);return}
   if(!S.alerted){const sp=living('p').find(p=>p.cls!=='turret'&&!(p.disg>0)&&dist(e,p)<=e.vis&&los(G[e.z][e.x],G[p.z][p.x]));if(sp){alarm(`${sp.name} has been spotted`)}else return}
   if(e.seen)focus(e);await sleep(e.seen?280:60);
   if(e.leader){const ex=S.info.exits;if(!ex.length)return;const far=reach(e,40);let best=null;for(const t of ex){if(far.d.has(key(t.x,t.z))&&(!best||far.d.get(key(t.x,t.z))<far.d.get(key(best.x,best.z))))best=t}
     if(best){const p=pathTo(far,best.x,best.z).slice(0,e.move);await moveAlong(e,p);if(G[e.z][e.x].exit&&!e.down){endMission(false,'The cell leader reached the boats and got away.');return}}
     else{const b=bestShot(e);if(b)await shoot(e,b.t)}return}
+  if(K.retreat&&e.rival&&e.hp<e.maxHp*K.retreat&&!e.retreated&&await aiRetreat(e))return;
+  if(e.cls==='medic'&&K.revive&&await aiRevive(e))return;
   if(e.cls==='medic'){const hurt=living('e').filter(a=>a!==e&&a.cls!=='turret'&&a.hp<a.maxHp*.6).sort((a,b)=>a.hp-b.hp)[0];
     if(hurt){const r=reach(e);let spot=null;for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);if(Math.max(Math.abs(x-hurt.x),Math.abs(z-hurt.z))<=1){spot=[x,z];break}}
       if(spot){await moveAlong(e,pathTo(r,spot[0],spot[1]));if(e.down)return;await face(e,hurt.x,hurt.z);const heal=e.trait==='surgeon'?hurt.maxHp:TUNING.ai.medicHeal;hurt.hp=Math.min(hurt.maxHp,hurt.hp+heal);updBar(hurt);if(hurt.seen)popup(hurt,'+'+(e.trait==='surgeon'?'full':TUNING.ai.medicHeal),'good');return}}}
@@ -1248,11 +1253,21 @@ async function aiAct(e){
   const r=reach(e),ps=knownTargets(e);if(!ps.length)return;let pick=null,bs=-1e9;const ox=e.x,oz=e.z;
   for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);e.x=x;e.z=z;let shot=0,flank=0;for(const t of ps){const c=hitChance(e,t);if(c>shot){shot=c;flank=coverOf(G[t.z][t.x],G[z][x])===0?1:0}}
     let cov=2;for(const t of ps)cov=Math.min(cov,coverOf(G[z][x],G[t.z][t.x]));const near=Math.min(...ps.map(t=>dist(e,t)));const tl=G[z][x];
-    let sc=shot+cov*TUNING.ai.coverWeight+tl.h*TUNING.ai.heightWeight+rnd()*4;if(e.fallback&&M.stages){const fr=M.stages[S.stage].front;if(fr!=null&&z>fr)sc-=(z-fr)*6}sc+=e.type==='marksman'?Math.min(near,7)*1.2:e.type==='infiltrator'?flank*22-near*2:-near*1.6;
+    let sc=shot+cov*TUNING.ai.coverWeight+tl.h*TUNING.ai.heightWeight+rnd()*4;if(e.fallback&&M.stages){const fr=M.stages[S.stage].front;if(fr!=null&&z>fr)sc-=(z-fr)*6}sc+=e.type==='marksman'?Math.min(near,7)*1.2:e.type==='infiltrator'?flank*22*K.flank-near*2:-near*1.6+(K.flank>1?flank*20*(K.flank-1):0);
     if(tl.cp&&tl.owner!=='e')sc+=14;if(tl.zone&&curObj()&&curObj().type==='hold')sc+=10;const ct=S.carrier;if(ct)sc-=dist({x,z},ct)*1.5;sc+=objectiveGuard(x,z);
     if(sc>bs){bs=sc;pick=[x,z]}}
   e.x=ox;e.z=oz;if(pick&&!(pick[0]===ox&&pick[1]===oz))await moveAlong(e,pathTo(r,pick[0],pick[1]));if(e.down)return;
-  b=bestShot(e);if(b&&b.c>=TUNING.ai.shootAfterMove)await shoot(e,b.t);else if(coverOf(G[e.z][e.x],G[ps[0].z][ps[0].x])>=1){e.ow=true;updBar(e)}}
+  b=bestShot(e);if(b&&b.c>=TUNING.ai.shootAfterMove)await shoot(e,b.t);else if(K.ow==='always'||(coverOf(G[e.z][e.x],G[ps[0].z][ps[0].x])>=1&&(K.ow>=1||rnd()<K.ow))){e.ow=true;updBar(e)}}
+// Hard: a badly hurt rival pulls back to the best cover away from your squad, once, and shoots if it still can.
+async function aiRetreat(e){const ps=knownTargets(e);if(!ps.length)return false;const r=reach(e),ox=e.x,oz=e.z;let pick=null,bs=-1e9;
+  for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);if(G[z][x].trapZone)continue;let cov=2;for(const t of ps)cov=Math.min(cov,coverOf(G[z][x],G[t.z][t.x]));const near=Math.min(...ps.map(t=>Math.hypot(t.x-x,t.z-z)));const sc=cov*20+Math.min(near,8)*2;if(sc>bs){bs=sc;pick=[x,z]}}
+  if(!pick||(pick[0]===ox&&pick[1]===oz))return false;e.retreated=true;await moveAlong(e,pathTo(r,pick[0],pick[1]));if(e.down)return true;if(e.seen)log(`${e.name} pulls back to cover.`);const b=bestShot(e);if(b&&b.c>=TUNING.ai.shootAt)await shoot(e,b.t);return true}
+// Hard: medics get a downed rival back on their feet before anything else.
+async function aiRevive(e){const dn=units.filter(a=>a.team==='e'&&a.rival&&a.down&&!a.gone);if(!dn.length)return false;const r=reach(e);let spot=null,who=null,bd=1e9;
+  for(const a of dn)for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);if(Math.max(Math.abs(x-a.x),Math.abs(z-a.z))<=1&&r.d.get(k)<bd){bd=r.d.get(k);spot=[x,z];who=a}}
+  if(!spot)return false;if(spot[0]!==e.x||spot[1]!==e.z)await moveAlong(e,pathTo(r,spot[0],spot[1]));if(e.down||!who.down)return true;await face(e,who.x,who.z);
+  who.down=false;who.hp=TUNING.abilities.patch.revive;who.moved=who.acted=true;who.retreated=false;who.ringMesh.visible=true;if(who.rig)who.rig.setBase('Idle');else{who.lie.rotation.x=0;who.lie.position.y=0}updBar(who);e.acted=true;
+  if(who.seen){popup(who,'Revived','hurt')}log(`The enemy medic gets ${who.seen?who.name:'someone'} back up.`);sinceNote('rev:'+who.nid+':'+S.turn,`${who.name} was revived`);return true}
 function objectiveGuard(x,z){const o=curObj();if(o&&o.type==='escort'&&S.bot)return -Math.hypot(S.bot.x-x,S.bot.z-z)*.5;if(!o||!o.targets)return 0;let s=0;for(const[tx,tz]of o.targets)if((S.prog[key(tx,tz)]||0)<o.need)s-=Math.hypot(tx-x,tz-z)*.6;return s}
 
 /* ---------- end ---------- */

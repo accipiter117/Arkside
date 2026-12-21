@@ -75,6 +75,8 @@ function moveLinks(u,x,z){const out=[],a=G[z][x];if(!freeRunner(u))return out;
   // drain tunnels: any build, either way, out of sight
   for(const tn of S.tunnels||[]){let ex=null;if(tn.x1===x&&tn.z1===z)ex=[tn.x2,tn.z2];else if(tn.x2===x&&tn.z2===z)ex=[tn.x1,tn.z1];if(ex){const b=G[ex[1]][ex[0]];if(b&&!b.obj)out.push([ex[0],ex[1],2+Math.ceil((Math.abs(ex[0]-x)+Math.abs(ex[1]-z))/8),'tunnel'])}}
   if(u.body!=='heavy')for(const zp of S.zips||[])if(zp.x1===x&&zp.z1===z){const b=G[zp.z2][zp.x2];if(b&&!b.obj)out.push([zp.x2,zp.z2,1,'zip'])}
+  // Easy: enemies don't use ziplines or drain tunnels.
+  if(u.team==='e'&&!SK().routes)return out.filter(l=>l[3]!=='zip'&&l[3]!=='tunnel');
   return out}
 // Vault and gap costs above include the tile walked into (2 = one step plus
 // the free vault for lights; 3 = one step plus 1 for mediums; a medium's
@@ -275,10 +277,10 @@ function mechSpotCheck(){if(!S.points||M.defend)return;for(const p of S.points){
   for(const v of squad()){if(v.down||v.disg>0)continue;if(beam.some(([x,z])=>x===v.x&&z===v.z)){if(!S.alerted)alarm(`${v.name} was caught in the searchlight`);else log(`${v.name} is in the searchlight beam.`);
     if(!S.slCalled){S.slCalled=true;const sp=mechFreeNear({x:p.x,z:p.z});if(sp){const e=spawnEnemy('trooper',sp.x,sp.z,S.R);e.fresh=true;log('The searchlight calls in reinforcements.')}}return}}}}
 // Enemy AI: set off a trap if it would catch your squad and none of theirs.
-async function mechEnemyTraps(){if(!S.traps)return;for(const t of S.traps){if(!trapLive(t))continue;const area=trapArea(t);
-  const mine=squad().filter(v=>!v.down&&area.some(([x,z])=>x===v.x&&z===v.z)).length,theirs=living('e').filter(v=>area.some(([x,z])=>x===v.x&&z===v.z)).length;if(!mine||theirs)continue;
+async function mechEnemyTraps(){if(!S.traps)return;const K=SK();if(!K.traps)return;for(const t of S.traps){if(!trapLive(t))continue;const area=trapArea(t);
+  const mine=squad().filter(v=>!v.down&&area.some(([x,z])=>x===v.x&&z===v.z)).length,theirs=living('e').filter(v=>area.some(([x,z])=>x===v.x&&z===v.z)).length;if(mine<K.traps||!mine||theirs)continue;
   if(TRAP_SHOOT.has(t.type)){const sh=living('e').filter(e=>e.cls!=='turret'&&!e.acted&&e.seen!==undefined).map(e=>({e,c:trapShot(e,t)})).filter(o=>o.c>0).sort((a,b)=>b.c-a.c)[0];
-    if(sh&&rnd()<TUNING.traps.enemyShootChance){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=rnd()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
+    if(sh&&(K.traps>1||rnd()<TUNING.traps.enemyShootChance)){sh.e.acted=true;await face(sh.e,t.x,t.z);const hit=rnd()*100<sh.c;if(sh.e.group){sh.e.group.visible=true}if(hit)await trapFire(t,sh.e);else log('The enemy shoots at a trap and misses.')}}
   else{const e=living('e').find(e=>e.cls!=='turret'&&!e.acted&&adj(e,t));if(e){e.acted=true;await trapFire(t,e)}}}}
 // Player shot at a trap.
 async function fireAtTrap(u,t){const c=trapShot(u,t);if(!c)return;clearUndo();S.busy=true;refresh();await face(u,t.x,t.z);const hit=rnd()*100<c;
