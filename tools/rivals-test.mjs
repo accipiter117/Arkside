@@ -39,11 +39,13 @@ try {
       const brief = await page.$$eval('#v-brief .rv-brief div', d => d.map(x => x.textContent));
       check(brief.length === 2 && /^Rivals: /.test(brief[0]) && /Grunts: \d+/.test(brief[1]), `${faction} op ${i + 1}: briefing has the two rival lines (${brief.join(' / ')})`);
       if (i === 1) check(brief[1].includes('injured'), `${faction} op 2: briefing names the injured rival`);
+      // Injured rivals sit out, so a run of bad luck can leave fewer than four fit.
+      const fit = await page.evaluate(f => Math.min(4, SAVE.rivals[f].members.filter(r => !r.injured).length), faction);
       await page.click('#deploy');
       await page.waitForFunction(() => ARKSIDE.units.length > 0, null, {timeout: 20000});
       await page.waitForTimeout(800);
       const sp = await page.evaluate(() => ({on: S.rivalsOn, rivals: units.filter(u => u.rival && !u.gone).map(u => u.rival.id), tags: units.filter(u => u.rival).every(u => u.el && u.el.classList.contains('rival') && u.el.textContent.includes(u.name)), allies: units.filter(u => u.ally && !u.gone).length, allyTags: units.filter(u => u.ally).every(u => u.el && u.el.classList.contains('ally')), intel: (S.intel || []).length, grunts: living('e').filter(e => !e.rival && e.cls !== 'bot').length}));
-      check(sp.on && sp.rivals.length === 4, `${faction} op ${i + 1}: four rivals deployed (${sp.rivals.join(',')})`);
+      check(sp.on && sp.rivals.length === fit, `${faction} op ${i + 1}: ${fit} rivals deployed, every fit one up to four (${sp.rivals.join(',')})`);
       check(sp.tags, `${faction} op ${i + 1}: rivals carry name tags with the rival marker`);
       check(sp.allies === 2 && sp.allyTags, `${faction} op ${i + 1}: two militia allies spawned`);
       check(sp.intel === 2, `${faction} op ${i + 1}: two intel pickups placed`);
