@@ -82,3 +82,13 @@ Enemy stats are now identical at every difficulty; only behaviour, reinforcement
 - Difficulty now separates clearly, mostly through defence: Hard enemies break your line twice as often as Normal ones, Easy ones almost never.
 - On attack, Easy lets the bot get noticeably further. Normal and Hard attacks are about equally hard for the bot; Hard’s 6% against Normal’s 1% is a handful of games and within noise.
 - As above, the bot is a weaker player than a person, so read these as relative, not as the win rate you’ll see.
+
+## Tidewater rooftops fixed (`docs/balance/tidewater-hold.md`, `tidewater-run.md`)
+
+The south rooftops where both sides start were three islands: the west and middle roofs were cut off by flooded alleys (too far below the roofs to jump) and two rope bridges led into water. Only the east roof connected to the map, so in Tidewater Hold most of the enemy squad could never reach the relay, and in Tidewater Run three of your four operatives started stranded. Two boardwalks now join the west and middle roofs to the network, the rope bridges span roof to roof, and `tools/maps/validate_long.py` now checks every spawn and every body on its own (pooling the spawns is what hid this).
+
+| Normal, 10 games per side | Before | After |
+|---|---|---|
+| Tidewater Hold: enemy gets past stage 1 | 0 of 20 | 15 of 20 |
+| Tidewater Hold: enemy downs per game | 2 to 4 | 10 to 14 |
+| Tidewater Run: your attacks won | 0% | 20 to 30% |

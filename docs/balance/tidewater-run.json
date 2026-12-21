@@ -1,0 +1,1054 @@
+{
+ "label": "tidewater-run",
+ "diff": "normal",
+ "xp": 300,
+ "games": 10,
+ "rows": [
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "side": "resistance",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 30,
+   "turns": 18.7,
+   "budget": 13,
+   "budgetMax": 35,
+   "failStage": {
+    "2": 5,
+    "3": 2
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 50
+   },
+   "downsPlayer": 17.5,
+   "downsEnemy": 9.1,
+   "errors": 0,
+   "stuck": 0
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "side": "security",
+   "defend": false,
+   "games": 10,
+   "played": 10,
+   "attackWin": 20,
+   "turns": 16,
+   "budget": 13,
+   "budgetMax": 35,
+   "failStage": {
+    "2": 7,
+    "3": 1
+   },
+   "worstStage": {
+    "stage": 2,
+    "share": 70
+   },
+   "downsPlayer": 13.9,
+   "downsEnemy": 8.5,
+   "errors": 0,
+   "stuck": 0
+  }
+ ],
+ "usage": {
+  "p": {
+   "routes": {
+    "zipline": 187,
+    "gap": 65,
+    "tunnel": 20
+   },
+   "abil": {
+    "grenade": 47,
+    "patch": 102
+   },
+   "traps": {
+    "barrels": 1
+   }
+  },
+  "e": {
+   "routes": {
+    "gap": 111,
+    "vent": 15,
+    "zipline": 6,
+    "tunnel": 18,
+    "winch": 6,
+    "ladder": 4
+   },
+   "abil": {},
+   "traps": {
+    "barrels": 1
+   }
+  }
+ },
+ "results": [
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 7,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 18,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 5,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 2
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1216,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 7,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 18,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 6,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 2
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 4,
+      "zipline": 1,
+      "vent": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1242,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 15,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 21,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 18,
+    "e": 6
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 8,
+      "gap": 3
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 9,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1634,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": true,
+   "atkWon": true,
+   "over": true,
+   "why": "",
+   "turns": 17,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 19,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 12,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 10,
+      "gap": 3,
+      "tunnel": 3
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 11,
+      "winch": 1,
+      "tunnel": 1,
+      "zipline": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1771,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 15,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 10,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 19,
+    "e": 4
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 14
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3,
+      "tunnel": 1,
+      "winch": 2
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 758,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": true,
+   "atkWon": true,
+   "over": true,
+   "why": "",
+   "turns": 32,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 4,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 30,
+    "e": 16
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 21,
+      "gap": 5,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 9
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "gap": 10,
+      "tunnel": 1,
+      "winch": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1203,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 11,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 14,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 13,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 8
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "gap": 4,
+      "tunnel": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 733,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 11,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 18,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 14,
+      "gap": 2
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 2,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 723,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 1,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 7,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 18,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 6,
+    "e": 1
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 2,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 458,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 2,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 11,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 14,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 10,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 6
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "gap": 5
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 543,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": true,
+   "atkWon": true,
+   "over": true,
+   "why": "",
+   "turns": 33,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 3,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 25,
+    "e": 24
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 16,
+      "gap": 8,
+      "tunnel": 3
+     },
+     "abil": {
+      "grenade": 7,
+      "patch": 11
+     },
+     "traps": {
+      "barrels": 1
+     }
+    },
+    "e": {
+     "routes": {
+      "gap": 8,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1254,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "resistance",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "Out of time. The enemy held the line.",
+   "turns": 36,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 0,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 29,
+    "e": 21
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 6,
+      "gap": 15,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 15
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 8,
+      "ladder": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1475,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 3,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 9,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 16,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 9,
+    "e": 3
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 6,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 1
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 2,
+      "gap": 4,
+      "tunnel": 1,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 520,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 7,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 8,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 17,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 8,
+    "e": 2
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 5
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "gap": 6,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 564,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 6,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 11,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 15,
+    "e": 8
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 12,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 1,
+      "patch": 2
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 2,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 633,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 4,
+   "diff": "normal",
+   "defend": false,
+   "won": true,
+   "atkWon": true,
+   "over": true,
+   "why": "",
+   "turns": 30,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 6,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 17,
+    "e": 20
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 8,
+      "gap": 11,
+      "tunnel": 5
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 16
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "gap": 8,
+      "tunnel": 4
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1150,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 5,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 24,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 12,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 27,
+    "e": 11
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 14,
+      "gap": 8
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 10
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 10,
+      "vent": 1,
+      "tunnel": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 1070,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 8,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 14,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 11,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 14,
+    "e": 5
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 10,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 3,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "vent": 1,
+      "gap": 4,
+      "tunnel": 1,
+      "winch": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 642,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 10,
+   "diff": "normal",
+   "defend": false,
+   "won": false,
+   "atkWon": false,
+   "over": true,
+   "why": "The whole squad is down.",
+   "turns": 9,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 16,
+   "stage": 1,
+   "stages": 3,
+   "stageName": "The drowned market",
+   "downs": {
+    "p": 8,
+    "e": 7
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 5,
+      "gap": 1
+     },
+     "abil": {
+      "grenade": 2,
+      "patch": 3
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 3,
+      "zipline": 1
+     },
+     "abil": {},
+     "traps": {}
+    }
+   },
+   "error": null,
+   "ms": 492,
+   "consoleErrors": []
+  },
+  {
+   "op": "x4",
+   "title": "Tidewater Run",
+   "faction": "security",
+   "seed": 9,
+   "diff": "normal",
+   "defend": false,
+   "won": true,
+   "atkWon": true,
+   "over": true,
+   "why": "",
+   "turns": 34,
+   "budget": 13,
+   "budgetMax": 35,
+   "turnsLeft": 2,
+   "stage": 2,
+   "stages": 3,
+   "stageName": "The docks",
+   "downs": {
+    "p": 25,
+    "e": 23
+   },
+   "tally": {
+    "p": {
+     "routes": {
+      "zipline": 18,
+      "gap": 5,
+      "tunnel": 2
+     },
+     "abil": {
+      "grenade": 6,
+      "patch": 11
+     },
+     "traps": {}
+    },
+    "e": {
+     "routes": {
+      "gap": 4,
+      "tunnel": 1,
+      "ladder": 1
+     },
+     "abil": {},
+     "traps": {
+      "barrels": 1
+     }
+    }
+   },
+   "error": null,
+   "ms": 1110,
+   "consoleErrors": []
+  }
+ ]
+}

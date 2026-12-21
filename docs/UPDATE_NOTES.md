@@ -249,3 +249,8 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 - Both numbers live in `src/tuning.js` (`attackTurns` and `combat.gruntDamage`).
 - Replays recorded before a balance change no longer offer “Watch the replay”, because they would play out differently on the new numbers.
 - The balance bot now steps onto exits and items when extracting, and gets Mara Quill onto the boats, rather than stopping next to them.
+
+# Update 30: Tidewater rooftops joined up
+
+- **Fixed: stranded start roofs on Tidewater.** The west and middle rooftops where squads start were cut off by flooded alleys, so in Tidewater Hold most of the enemy squad could never reach the spotter relay, and in Tidewater Run three of your four operatives started stranded. Two new plank boardwalks join those roofs to the rest, and two rope bridges that led into the water now span roof to roof.
+- The operation map checker now tests every spawn point and every build on its own, so a stranded start can’t hide behind a connected one again.

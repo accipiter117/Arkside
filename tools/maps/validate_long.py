@@ -50,7 +50,8 @@ def links(G,NX,NZ,body,x,z,zips):
         if m['f']=='r' and abs(m['h']-a['h'])<=.5 and abs(dh)<=.5:
             if body=='light':yield bx,bz,2
             elif body=='medium':yield bx,bz,3
-        if (m['f'] in '_=' or (m['ch']=='~' and CH)) and abs(dh)<=1:
+        # a one-tile water channel only counts as a jump at the jumper's own level (as in moveLinks)
+        if (m['f'] in '_=' or (m['ch']=='~' and CH and abs(m['h']-a['h'])<=.5)) and abs(dh)<=1:
             if body=='light':yield bx,bz,2
             elif body=='medium':yield bx,bz,(2 if m['f']=='=' else 3)+(1 if dh>.5 else 0)
     if body=='light':
@@ -107,6 +108,23 @@ for k,d in L.items():
                 if sc['stage']==si:res[sc['id']]=[near(R,p) for p in sc['targets']]
             out.append((body,res))
         print(k,'stage',si,out)
+        # every spawn on its own, every body: the objective must be reachable
+        # (pooling the spawns hid stranded start roofs on Tidewater)
+        zl=[tuple(z) for z in d.get('zips',[])]
+        for p in sp:
+            for body in('light','medium','heavy'):
+                R=reach(G,NX,NZ,body,[p],zl);miss=[]
+                for o in st['objectives']:
+                    if 'targets' in o and o['type']!='plant' and all(near(R,q)>=999 for q in o['targets']):miss.append(o['type'])
+                    if o['type']=='plant' and all(near(R,q)>=999 for q in o['targets']):miss.append('plant')
+                    if o['type']=='escort' and near(R,o['path'][0])>=999:miss.append('escort')
+                    if o['type'] in('extract','rescue'):
+                        ex=[(t['x'],t['z']) for r in G for t in r if t['ch']=='E']
+                        if all(R.get(q,999)>=999 for q in ex):miss.append(o['type']+' exit')
+                        if o['type']=='extract':
+                            it=[(t['x'],t['z']) for r in G for t in r if t['ch']=='I']
+                            if all(R.get(q,999)>=999 for q in it):miss.append('extract item')
+                if miss:print(k,'stage',si,'STRANDED',body,'from',p,'cannot reach',miss);ok=False
         # apply stage completion effects
         for o in st['objectives']:
             for p in o.get('clears',[])+(o.get('targets',[]) if o['type']=='plant' else []):G[p[1]][p[0]]['ch']='.'
