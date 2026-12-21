@@ -65,7 +65,7 @@ try {
   if (!persisted) throw new Error('recruit not saved'); log('recruit survives a reload');
 
   // Start a mission with the recruit.
-  await page.evaluate(a => { SAVE.settings.sound = false; SAVE.settings.units = 'animated'; SPD = .2; setFaction('resistance'); CUR.mi = 0; const r = SAVE.roster.resistance; PICK = [r.at(-1).id, ...r.slice(0, 3).map(o => o.id)]; viewBrief() }, ANIM);
+  await page.evaluate(a => { SAVE.settings.sound = false; SAVE.settings.units = 'animated'; window.TEST_SPD = .2; SPD = .2; setFaction('resistance'); CUR.mi = 0; const r = SAVE.roster.resistance; PICK = [r.at(-1).id, ...r.slice(0, 3).map(o => o.id)]; viewBrief() }, ANIM);
   await page.click('#deploy');
   await page.waitForFunction(() => ARKSIDE.units.length > 0, null, {timeout: 20000});
   const inSquad = await page.evaluate(() => squad().some(u => u.name === 'Testa'));

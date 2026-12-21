@@ -36,7 +36,7 @@ Map sources and a reachability validator live in `tools/maps/` (`python3 tools/m
   - Medium: 110 HP, move 5, vision 6. Wall-climbs two levels, grabs ledges across gaps, drop-rolls three levels, fits through gaps.
   - Heavy: 150 HP, move 4, vision 5. Mantles one level, shoulder-charges through barricades and sheet walls, drops two levels, no vents or gaps.
   - Full table under Climbing, parkour, traps and civilians below.
-- **Difficulty** (`DIFF`): Easy, Normal, Hard scale enemy accuracy, damage and health, the size of reinforcement waves, and (on Easy) squad health.
+- **Difficulty** changes how well the enemy plays, not their stats (`TUNING.difficulty` and `TUNING.skill`). Enemy accuracy, damage and health are the same at every level. Easy: enemies still take cover but spread their fire, don’t flank, don’t use ziplines, tunnels or traps, rarely go on overwatch, and reinforcement waves are smaller; your operatives get +15 health. Normal: the original AI. Hard: enemies focus the weakest, most exposed or already-hit operative, flank deliberately, use every route their build allows, spring traps only when two or more of yours are in the zone, set overwatch whenever they don’t shoot, medics revive downed rivals first, and badly hurt rivals pull back into cover.
 - **Hit chance:** weapon accuracy, minus range falloff past optimal range, minus 20 (half cover) or 40 (full cover), plus 15 for height (minus 10 if lower), plus 20 against unaware enemies, plus 10 against spotted enemies. Flanked targets take 20% more damage.
 - **Fog of war:** you see what your squad sees. Missions mostly start undetected. Last known enemy positions show as markers.
 - **Overwatch:** costs the turn, reaction shot at minus 10 against the first enemy that moves in range and sight. AI uses it too.
@@ -62,15 +62,25 @@ The Operative Creator lives in the game (`src/creator-ui.js`): Roster, then Recr
 - Menus use gunmetal plates with chamfered corners and condensed type, with a Resistance skin (orange, hazard stripes, tape, grain) and a Security skin (steel blue, cyan rules, corner brackets, grid).
 - Mission HUD is map-first (about 8 to 12% of the screen): objective pill, menu sheet, map button (minimap), one rotate button, squad rail, round action buttons, aim with Fire and Cancel, a details sheet, and toasts.
 - Effects: tracers, muzzle lights, sparks, debris, smoke, camera shake, hit flashes, overwatch range rings.
-- Audio is synthesised with WebAudio. Settings: graphics high or low, sound, game speed.
+- Audio is synthesised with WebAudio. Settings: graphics high or low, sound, enemy speed (Watch, Fast or Instant; your own operatives always animate at Watch), and the “Since your last turn” card.
+- The enemy turn: the HUD fades to 15% and ignores taps, the camera frames enemy actions unless you move it, and the turn starts with a short summary card of what happened.
+- Keyboard shortcuts exist for laptops but nothing needs them, and nothing needs a right mouse button.
 
 ## Current units
 All operatives and enemies are the animated Quaternius Toon Shooter soldiers (`src/units.js`): Security `soldier_ct`, Resistance `soldier_t`, recoloured from the creator look, with the creator head, armour, class gear and weapon attached to bones, and body types done by bone scaling. Clips: Idle, Duck on overwatch and in crawl vents, Walk or Run (lights) while moving, Jump on climbs and drops, Idle_Shoot per shot, HitReact, Death when downed. If the models can't load, units fall back to a plain capsule soldier (`capsuleSoldier`). The old procedural "Classic" bodies are gone; `settings.units` stays in saves for compatibility but isn't used.
 
 Clothing shapes come from the base models, so tops (tee, tank, hoodie, jacket) don't change the silhouette yet; gloves recolour the hands.
 
+## Seeds, replays and bots
+- Every mission runs from a seed (`S.R`, mulberry32); gameplay randomness goes through `rnd()`. `?seed=` fixes the next one.
+- Player orders go through `order()` and are logged with the RNG state; undo pops them. The last finished mission per faction is stored in `arkside.replay.v1` with a hash of `TUNING`, and is only offered for replay while the numbers match.
+- Replays, Watch a battle and the balance runner run in a sandbox (`sandboxIn`/`sandboxOut`): the save is copied and `persist()` does nothing until it’s restored.
+- `src/bot.js` plays your side: routes by body type, works and opens objectives, heals, grenades, takes good shots and prefers cover. It is weaker than a person, so its win rates are a floor (see `docs/BALANCE.md`).
+
 ## Operations
 Long multi-stage missions (`OPERATIONS`), see `docs/OPERATIONS_PLAN.md`. Map sources live in `tools/maps/` (x1 in `long.py`, `tower.py`, `terminal.py`, `tidewater.py`, `foundry.py`); `validate_long.py` checks reachability and `sync.py` copies the layers into `engine.js`. Attack versions move your drop point forward as stages fall; defence versions (`defend:true`, e.g. `x1d`) flip the roles. Campaign order: Resistance x1, x1d, x2, x3d, x4, x4d, x5, x5d; Security x1, x1d, x2d, x3, x4, x4d, x5, x5d (Container City, Security Tower, Terminal, Tidewater, Service Lift), with the attacker AI assigning pushers, escorts and flankers each turn. Downed operatives can redeploy at the drop point (by choice, or automatically after 3 turns) or wait for a medic.
+
+Turn budgets: the attacking side gets `TUNING.attackTurns` on top of each operation’s turns (+2 at the start, +2 as each stage opens); in defence operations that lengthens your hold. Your side’s damage to unnamed enemies is multiplied by `TUNING.combat.gruntDamage` (1.3); rivals, turrets and the escort robot take normal damage.
 
 ## Climbing, parkour, traps and civilians (`src/mechanics.js`)
 - Movement by body type (update 18, every build gets its own way round):

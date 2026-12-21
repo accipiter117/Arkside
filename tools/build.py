@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
 JS_PARTS = {
+    "//__TUNING__": "tuning.js",
     "//__CREATOR_CORE__": "creator-core.js",
     "//__MODEL_KIT__": "model-kit.js",
     "//__UNITS__": "units.js",
@@ -33,6 +34,7 @@ JS_PARTS = {
     "//__MECH__": "mechanics.js",
     "//__RIVALS__": "rivals.js",
     "//__CONTROL__": "control.js",
+    "//__BOT__": "bot.js",
     "//__TERRAIN_KIT__": "terrain-kit.js",
     "//__RETARGET__": "retarget.js",
     "//__UNITS_BASE__": "units-base.js",

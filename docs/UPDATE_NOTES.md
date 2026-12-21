@@ -208,3 +208,44 @@ Built in the Claude chat and already playable there. This brings the repo up to 
 # Update 24: rooftop flicker fixed
 
 - Walkable rooftops (container homes, the cantina, office, towers, Founders' apartments and walls, control rooms) no longer flicker in a dark checkerboard as the camera moves or zooms. The roof's floor tiles and the building's own roof cap were drawn at exactly the same height; the building now sits a hair lower so the tiles always show.
+
+# Update 25: lessons from the other games, part 1 (quick wins)
+
+- **Enemy speed: Watch, Fast or Instant** (Settings and the in-game menu). Instant resolves enemy, ally and civilian turns at once: units snap to their end tiles and shots show only as hit and miss popups. Your own operatives always animate at Watch speed. Old saves keep their choice (`settings.fast:true` becomes Fast); the new value is `settings.speed`.
+- **The HUD steps back on the enemy turn.** The squad rail and action row fade to 15% and ignore taps until your turn starts. The objective pill and menu stay.
+- **The camera frames enemy actions** (Watch and Fast): it holds still when the action is already on screen, and pulls back to where you left it when your turn starts. Move the camera yourself during the enemy turn and it stops framing and stays where you put it.
+- **"Since your last turn"** card at the start of each turn: who was hit and for how much, who went down, enemy objective progress, rivals spotted, traps the enemy sprang and reinforcements. Five lines at most, then "+ n more". Tap to dismiss; Settings and the in-game menu turn it off (`settings.since`).
+- **Keyboard shortcuts** for laptops: 1 to 4 operatives, Q W E R the action buttons, F aims at the best shot and fires on a second press, Esc backs out, Space or Enter ends the turn (same confirmation), Z undoes, arrows or Shift+WASD pan, + and - zoom, [ and ] rotate. Key labels appear on the buttons only after a key is pressed and disappear at the next touch.
+- **One tuning table.** Every balance number now lives in `src/tuning.js` (`TUNING`), read everywhere from there: bodies, weapons, enemy types, difficulty, levels, the hit chance formula, ability numbers, enemy AI thresholds, traps, civilians, rival bonuses and per-operation turn overrides. `docs/TUNING.md` lists the numbers worth trying first. No balance changes: unit stats and hit chances match the previous build exactly.
+
+# Update 26: lessons from the other games, part 2 (replays and spectating)
+
+- **Seeded missions.** Every mission and operation runs from a seed, so the same seed and the same orders always play out the same way. Add `?seed=anything` to the address to fix the next mission's seed (handy for reproducing a bug).
+- **Command log.** Every order you give (move, shoot, ability, objective, trap, end turn and so on) is recorded, with the random number state. Undo takes the last order back off the log, so a replay never sees undone moves.
+- **Watch the replay** on the debrief screen: the last finished mission on each side, replayed with no fog at 1×, 2× or 4×, with a scrubber to jump to any turn. It runs in a sandbox, so nothing it does touches your campaign.
+- **Watch a battle** from the title menu: pick a side and any mission or operation, and bots play both sides with no fog. Also sandboxed.
+- **`tools/replay-test.mjs`** plays four missions with the bot (including an undo), replays each from its log and checks the end state matches exactly.
+- Enemy looks now vary with the seed, so two runs of the same mission can field slightly different looking squads (same stats).
+
+# Update 27: lessons from the other games, part 3 (balance runner)
+
+- **`tools/balance.mjs`** plays every operation with bots on both sides, seeded, and reports attack win rate, turns used against the turns available, which stage stops the attackers, downs, and how often routes, abilities and traps get used. Results go to `docs/balance/`; `docs/BALANCE.md` explains how to read them and summarises the first full run.
+- **Fixed: Service Lift’s escort robot never appeared** when escorting it was the first stage, so that stage couldn’t be won. It now spawns at the start.
+- The player bot got smarter for this: it routes the way its body can actually go, smashes walls in the way with grenades when that’s the only route, goes and works an objective in reach before taking a shot, and walks the escort robot.
+
+# Update 28: difficulty is now about how the enemy plays
+
+- **Enemy stats are the same at every difficulty.** Easy no longer weakens enemies and Hard no longer buffs them. Easy keeps +15 health for your operatives.
+- **Easy:** enemies still use cover, but spread their fire, don’t flank, don’t use ziplines, tunnels or traps, rarely go on overwatch, and send smaller reinforcement waves.
+- **Normal:** the enemy AI you know.
+- **Hard:** enemies gang up on whoever is weakest, most exposed or already hit; flank on purpose; use every route their build allows; wait to spring a trap until two or more of yours are in it; go on overwatch whenever they don’t shoot; medics revive downed rivals first; and badly hurt rivals pull back into cover.
+- All of it lives in `TUNING.skill` in `src/tuning.js`. `docs/BALANCE.md` has the measured effect of each level.
+- Fixed: the balance bot could reuse a route map from the previous game, which made a few results differ between runs.
+
+# Update 29: attackers get more time, and the rank and file go down easier
+
+- **More turns for the attacking side in operations:** +2 at the start and +2 each time a new stage opens. Briefings and stage banners show the new totals. In defence operations the enemy is the attacker, so you hold a little longer.
+- **Your squad hits unnamed enemies 30% harder.** Named rivals, turrets and the escort robot are as tough as before.
+- Both numbers live in `src/tuning.js` (`attackTurns` and `combat.gruntDamage`).
+- Replays recorded before a balance change no longer offer “Watch the replay”, because they would play out differently on the new numbers.
+- The balance bot now steps onto exits and items when extracting, and gets Mara Quill onto the boats, rather than stopping next to them.

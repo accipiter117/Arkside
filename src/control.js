@@ -29,7 +29,7 @@ function ctlLabel(st){const C=st&&S.ctl,m=st?M:curMission();if(!C)return `hold t
 // AI: pushers go and stand in the zone, in cover where they can; once inside they shoot.
 async function ctlPushAct(e){const tiles=ctlZoneTiles(ctlZone());if(!tiles.length)return aiShootOrMove(e);
   if(tiles.some(t=>t.x===e.x&&t.z===e.z)){const sh=bestShot(e);if(sh&&sh.c>=25)await shoot(e,sh.t);return}
-  const r=reach(e);let pick=null,bs=1e9;for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);if(!tiles.some(t=>t.x===x&&t.z===z))continue;const sc=r.d.get(k)-coverHere(x,z)*2+Math.random();if(sc<bs){bs=sc;pick=[x,z]}}
+  const r=reach(e);let pick=null,bs=1e9;for(const k of r.d.keys()){const[x,z]=k.split(',').map(Number);if(!tiles.some(t=>t.x===x&&t.z===z))continue;const sc=r.d.get(k)-coverHere(x,z)*2+rnd();if(sc<bs){bs=sc;pick=[x,z]}}
   if(pick){await moveAlong(e,pathTo(r,pick[0],pick[1]));if(!e.down){const sh=bestShot(e);if(sh&&sh.c>=30)await shoot(e,sh.t)}return}
   const c=ctlZone();return approach(e,G[c.z][c.x])}
 // ---------- drawing ----------
